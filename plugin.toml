@@ -1,11 +1,11 @@
 [plugin]
 id = "pukey_compass"
 name = "酒鬼女神军师"
-description = "看对局数值并给建议的军师（不自动操作）"
-short_description = "截屏读《酒鬼女神》对局数值，给中文建议的军师"
-keywords = ["酒鬼女神", "pukey", "军师", "ocr", "截图"]
+description = "《酒鬼女神》实时军师：截屏识别醉意上限、三杯酒劲、梵诡规则与手牌，推算「你喝哪杯、她接下来会怎样、能不能超醉」并给出中文建议，支持让 Yui 一句话播报。只读、不自动操作。"
+short_description = "盯《酒鬼女神》对局：读数值、三杯酒劲、规则与手牌，告诉你喝哪杯、能不能超醉"
+keywords = ["酒鬼女神", "酒鬼女神的酒诡", "pukey", "军师", "OCR", "截图", "超醉", "手牌识别", "Yui"]
 passive = false
-version = "0.3.4"
+version = "0.3.5"
 type = "plugin"
 entry = "plugin.plugins.pukey_compass:PukeyCompassPlugin"
 
