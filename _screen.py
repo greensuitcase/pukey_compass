@@ -67,7 +67,10 @@ def ensure_dpi_awareness() -> None:
         logger.debug("设置 DPI 感知失败：%s", exc)
 
 
-_EnumWindowsProc = ctypes.WINFUNCTYPE(wintypes.BOOL, wintypes.HWND, wintypes.LPARAM)
+try:
+    _EnumWindowsProc = ctypes.WINFUNCTYPE(wintypes.BOOL, wintypes.HWND, wintypes.LPARAM)
+except AttributeError:  # 非 Windows 环境（CI）下 import 不炸
+    _EnumWindowsProc = None  # type: ignore[assignment]
 
 
 def _enum_visible_windows() -> List[int]:
