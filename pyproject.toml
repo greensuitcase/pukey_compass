@@ -1,0 +1,20 @@
+[project]
+name = "pukey_compass"
+version = "0.3.5"
+description = "《酒鬼女神》对局实时军师（只读屏幕）"
+dependencies = []
+
+[tool.neko.build]
+# 只打包运行时需要的东西：开发素材、标定截图、本地卡面、文档、测试不进包
+exclude_dirs = [
+    "_dev",
+    "calib",
+    "cards",
+    "rules",
+    "notes",
+    "docs",
+    "tests",
+    ".pytest_cache",
+    ".ruff_cache",
+]
+exclude_files = ["*.neko-plugin", "*.log"]
