@@ -1,4 +1,4 @@
-﻿[plugin]
+[plugin]
 id = "pukey_compass"
 name = "酒鬼女神军师"
 description = "看对局数值并给建议的军师（不自动操作）"
@@ -48,3 +48,14 @@ auto_peek = false
 ask_goal_enabled = true
 ask_goal_timeout_seconds = 10
 max_frames = 240
+
+[permissions.require]
+"system.env:read" = { reason = "读取 PUKEY_COMPASS_ART 等环境变量，定位游戏画集素材目录" }
+"system.process:spawn" = { reason = "启动本地 OCR 辅助进程（RapidOCR / PowerShell OCR）识别游戏画面上的数字与规则" }
+"system.fs:read" = { reason = "读取插件自带的卡牌/规则知识库、字形模板与配置，以及游戏安装目录里的官方卡集图" }
+"system.fs:write" = { reason = "把配置、缓存、对局日志与导出的诊断包保存到本插件的数据目录" }
+
+[permissions.ask."plugin_sdk.main_agent.messages:push"]
+reason = "在选杯阶段把当前局面和一句话建议播报给角色（关掉后只读不播报）"
+background = true
+background_reason = "播报由后台盯盘循环触发，不需要你先说话"

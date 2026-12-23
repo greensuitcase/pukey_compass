@@ -28,6 +28,9 @@ import asyncio
 import json
 import logging
 import subprocess
+
+# 让兄弟模块（_read/_board/... 里的 `import _glyphs` 这类绝对导入）在包模式下也能找到
+import sys as _sys
 import threading
 import time
 from datetime import datetime, timezone
@@ -45,14 +48,12 @@ from plugin.sdk.plugin import (
     ui,
 )
 
-# 让兄弟模块（_read/_board/... 里的 `import _glyphs` 这类绝对导入）在包模式下也能找到
-import sys as _sys
 _here_dir = str(Path(__file__).resolve().parent)
 if _here_dir not in _sys.path:
     _sys.path.insert(0, _here_dir)
 
 try:  # 作为包导入（plugin.plugins.pukey_compass）
-    from . import _advice, _board, _dataset, _diag, _input, _knowledge, _ocr, _rules, _screen, _state
+    from . import _advice, _board, _dataset, _diag, _input, _knowledge, _ocr, _read, _rules, _screen, _state, _stream
 except ImportError:  # 作为顶层模块导入（entry 里直接写 __init__:Class 时）
     import sys
 
@@ -64,6 +65,7 @@ except ImportError:  # 作为顶层模块导入（entry 里直接写 __init__:Cl
     import _input  # type: ignore
     import _knowledge  # type: ignore
     import _ocr  # type: ignore
+    import _read  # type: ignore
     import _rules  # type: ignore
     import _screen  # type: ignore
     import _state  # type: ignore
@@ -161,7 +163,6 @@ def _now_iso() -> str:
     return datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds")
 
 
-@neko_plugin
 def _catalog_require(cn: str, lv) -> int:
     """查 catalog 里某张牌某级的门槛；查不到返回 -1。"""
     try:
@@ -215,6 +216,7 @@ def _level_by_drunk(cn: str, drunk, offset: int = 0) -> int:
     return best or 1
 
 
+@neko_plugin
 class PukeyCompassPlugin(NekoPluginBase):
     """酒鬼女神军师：只读数值 + 中文建议。"""
 

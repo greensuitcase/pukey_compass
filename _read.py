@@ -7,10 +7,10 @@
 """
 from __future__ import annotations
 
-import logging
-
+import asyncio
 import ctypes
 import json
+import logging
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -19,13 +19,13 @@ import numpy as np
 from PIL import Image, ImageGrab, ImageOps
 
 try:  # 插件包里作为相对导入（入口 plugin.plugins.pukey_compass）
+    from . import _rules
     from ._glyphs import GlyphLibrary, coin_mask, normalize_glyph, split_glyph_columns
     from ._regions import BASE_SIZE, REGIONS
-    from . import _rules
 except ImportError:  # 顶层模块/调试脚本
+    import _rules
     from _glyphs import GlyphLibrary, coin_mask, normalize_glyph, split_glyph_columns
     from _regions import BASE_SIZE, REGIONS
-    import _rules
 
 # 左上角「梵诡」规则栏（3200x2000 坐标）：名称两块粉条
 RULE_ZONE = (500, 470, 500, 320)
@@ -463,7 +463,6 @@ async def read_state(
         return await ocr_text_of(engine, prep_plain_line(crop_region(shot, rect), 2))
 
     # 1) 硬币：OCR + 字形校正
-    coin_crop = crop_region(shot, boxes["coin"])
     coin_text = await region_text("coin")
     st.reads["coin"] = coin_text
     st.coin = read_coin(shot, coin_text, glyphs) if glyphs else first_int(coin_text)
@@ -899,6 +898,7 @@ def _cup_cells(shot_size: tuple[int, int]) -> list[tuple[int, int, int, int]]:
 
 def read_cup_values(shot: Image.Image, glyphs: GlyphLibrary) -> list[int | None]:
     """盲盒界面：查验过的杯子会显示白色数字，没查验的是「?」，返回 [5,None,None] 这种。"""
+    spare = _bottle_library_for_status()
     out: list[int | None] = []
     for box in _cup_cells(shot.size):
         crop = crop_region(shot, box)

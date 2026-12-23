@@ -20,3 +20,7 @@ hud_cache.json
 
 # 打包产物
 *.neko-plugin
+
+.pytest_cache/
+store.db
+__py_compile__/

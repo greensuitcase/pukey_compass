@@ -1,0 +1,6 @@
+{
+  "nekoPlugin.repoRoot": "../../tools/neko-src",
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/../../tools/neko-src"
+  ]
+}

@@ -105,27 +105,27 @@ def _gray(img: Image.Image) -> np.ndarray:
     return np.asarray(img.convert("L"), dtype=np.float32)
 
 
-def _corr2d(I: np.ndarray, T: np.ndarray) -> np.ndarray:
-    H, W = I.shape
-    h, w = T.shape
-    FA = np.fft.rfft2(I)
-    FT = np.fft.rfft2(T, s=I.shape)
-    c = np.fft.irfft2(FA * np.conj(FT), s=I.shape)
+def _corr2d(img: np.ndarray, tpl: np.ndarray) -> np.ndarray:
+    H, W = img.shape
+    h, w = tpl.shape
+    FA = np.fft.rfft2(img)
+    FT = np.fft.rfft2(tpl, s=img.shape)
+    c = np.fft.irfft2(FA * np.conj(FT), s=img.shape)
     return c[: H - h + 1, : W - w + 1]
 
 
-def _ncc(I: np.ndarray, T: np.ndarray) -> np.ndarray:
-    h, w = T.shape
-    T0 = T - T.mean()
+def _ncc(img: np.ndarray, tpl: np.ndarray) -> np.ndarray:
+    h, w = tpl.shape
+    T0 = tpl - tpl.mean()
     st2 = float((T0 * T0).sum())
-    P1 = np.pad(I, ((1, 0), (1, 0))).cumsum(0).cumsum(1)
-    P2 = np.pad(I * I, ((1, 0), (1, 0))).cumsum(0).cumsum(1)
-    H, W = I.shape
+    P1 = np.pad(img, ((1, 0), (1, 0))).cumsum(0).cumsum(1)
+    P2 = np.pad(img * img, ((1, 0), (1, 0))).cumsum(0).cumsum(1)
+    H, W = img.shape
     S1 = P1[h:, w:] - P1[:-h, w:] - P1[h:, :-w] + P1[:-h, :-w]
     S2 = P2[h:, w:] - P2[:-h, w:] - P2[h:, :-w] + P2[:-h, :-w]
     var = S2 - S1 * S1 / (h * w)
     var[var < 1e-3] = 1e-3
-    return _corr2d(I, T0) / np.sqrt(var * st2)
+    return _corr2d(img, T0) / np.sqrt(var * st2)
 
 
 def _inner(img: Image.Image) -> Image.Image:

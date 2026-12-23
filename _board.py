@@ -11,11 +11,11 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 try:  # 插件包里作为相对导入
-    from ._read import capture_game, read_state
     from . import _rules
+    from ._read import capture_game, read_state
 except ImportError:  # 顶层模块/调试脚本
-    from _read import capture_game, read_state
     import _rules
+    from _read import capture_game, read_state
 
 try:  # 插件包里作为相对导入
     from ._glyphs import GlyphLibrary
@@ -814,7 +814,7 @@ def _choose_plan(state) -> list[str]:
             klv = _hand_level("呕吐之吻") or 1
             copies = [h for h in _HAND if "恶魔的祝福" in h]
             lvs = [v for n, v in (_HAND_LEVELS or {}).items() if "恶魔的祝福" in str(n)]
-            ks = [min(int(l or 1) + 1, 5) for l in lvs]
+            ks = [min(int(lv or 1) + 1, 5) for lv in lvs]
             while ks and len(ks) < len(copies):
                 ks.append(ks[-1])
             if not ks and copies:

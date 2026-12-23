@@ -12,10 +12,10 @@
 from __future__ import annotations
 
 import json
+import logging
 import queue
 import subprocess
 import threading
-import logging
 from pathlib import Path
 from typing import Any, Dict, List, Mapping, Optional, Sequence
 
