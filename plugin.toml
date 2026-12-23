@@ -1,0 +1,50 @@
+﻿[plugin]
+id = "pukey_compass"
+name = "酒鬼女神军师"
+description = "看对局数值并给建议的军师（不自动操作）"
+short_description = "截屏读《酒鬼女神》对局数值，给中文建议的军师"
+keywords = ["酒鬼女神", "pukey", "军师", "ocr", "截图"]
+passive = false
+version = "0.3.4"
+type = "plugin"
+entry = "plugin.plugins.pukey_compass:PukeyCompassPlugin"
+
+[plugin.author]
+name = "蓝汐"
+
+[plugin.sdk]
+recommended = ">=0.1.0,<0.2.0"
+supported = ">=0.1.0,<0.3.0"
+
+[plugin.store]
+enabled = false
+
+[plugin.ui]
+enabled = true
+
+[[plugin.ui.panel]]
+id = "main"
+title = "酒鬼女神军师"
+entry = "ui/panel.tsx"
+context = "dashboard"
+permissions = ["state:read", "action:call"]
+
+[plugin_runtime]
+enabled = true
+auto_start = false
+
+# 面板「配置」页读这里的键；改完保存后重启插件生效。
+[pukey_compass]
+watch_interval_seconds = 5
+auto_start_watch = true
+report_cooldown_seconds = 8
+# OCR 档位初值（balanced｜fast｜auto）。平时不用在这里手改：面板上有「均衡 / 极速 / 自动」三个按钮，点了会写 ocr_mode.txt（优先于这里）。
+ocr_mode = "balanced"
+# 建议/播报的最短间隔（秒）：0=局面一变就说，常用 8 / 15 / 30
+advice_interval_seconds = 8
+
+# 半自动：选杯屏读不到当前醉意时，自动点一下「查看状态」读完再点「返回」（默认关；auto_peek.txt 优先）
+auto_peek = false
+ask_goal_enabled = true
+ask_goal_timeout_seconds = 10
+max_frames = 240

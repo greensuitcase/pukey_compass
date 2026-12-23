@@ -1,0 +1,1801 @@
+{
+  "Bar_Femme": [
+    {
+      "en": "zh-hant",
+      "zh": "要是——还想继续的话，记得叫我哦。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Not yet",
+      "zh": "还没",
+      "zh_hant": "還沒"
+    },
+    {
+      "en": "Non ancora",
+      "zh": "……哎～……故意吊我胃口，你真坏……",
+      "zh_hant": "……欸～居然吊我胃口，真是壞心眼……"
+    },
+    {
+      "en": "Enter the room",
+      "zh": "进入房间",
+      "zh_hant": ""
+    },
+    {
+      "en": "Odaya gir",
+      "zh": "……亲爱的，门的钥匙就在这里哦……",
+      "zh_hant": "……達令。門的鑰匙就在這裡喔……"
+    }
+  ],
+  "Bar_Souls": [
+    {
+      "en": "Silver Soul",
+      "zh": "白银之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Alma plateada",
+      "zh": "天国近了，你们应当悔改。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Golden Soul",
+      "zh": "黄金之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Alma dorada",
+      "zh": "你的罪，已得赦免。",
+      "zh_hant": "汝之罪過，已獲赦免。"
+    },
+    {
+      "en": "Intolerant Soul",
+      "zh": "拒绝之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Reddeden Ruh",
+      "zh": "醉鬼之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Blessed Soul",
+      "zh": "受祝福之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Benevolent Soul",
+      "zh": "慈爱之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Hopeful Soul",
+      "zh": "希望之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Faithful Soul",
+      "zh": "信仰之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Prudent Soul",
+      "zh": "深思之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Just Soul",
+      "zh": "正义之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Courageous Soul",
+      "zh": "勇气之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Disciplined Soul",
+      "zh": "秩序之魂",
+      "zh_hant": ""
+    }
+  ],
+  "BarTalk": [
+    {
+      "en": "zh-hant",
+      "zh": "到底是什么来头呢？",
+      "zh_hant": ""
+    },
+    {
+      "en": "Femme Femme Femme Femme",
+      "zh": "法姆。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Femme",
+      "zh": "亲爱的，干杯的时候，为什么要把酒杯举得高高的呢？",
+      "zh_hant": "達令，乾杯時為什麼要把酒杯舉得高高的呢？"
+    }
+  ],
+  "Battle": [
+    {
+      "en": "zh-hant",
+      "zh": "用地狱之酒玩俄罗斯轮盘。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Una plegaria de la diosa para ti",
+      "zh": "不～行。不行不行。我不允许。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Burn",
+      "zh": "烧得很旺吧？",
+      "zh_hant": ""
+    }
+  ],
+  "DEMO": [
+    {
+      "en": "zh-hant",
+      "zh": "请狠狠溺爱我",
+      "zh_hant": ""
+    },
+    {
+      "en": "THANK YOU FOR PLAYING",
+      "zh": "感谢游玩",
+      "zh_hant": ""
+    },
+    {
+      "en": "Keep Toasting",
+      "zh": "继续干杯",
+      "zh_hant": ""
+    },
+    {
+      "en": "Return to Reality",
+      "zh": "回到现实",
+      "zh_hant": "回到現實"
+    }
+  ],
+  "Drink": [
+    {
+      "en": "Hellmouth",
+      "zh": "地狱味美思",
+      "zh_hant": ""
+    },
+    {
+      "en": "Hellquila",
+      "zh": "地狱龙舌兰",
+      "zh_hant": ""
+    },
+    {
+      "en": "Hellspirytus",
+      "zh": "地狱生命之水",
+      "zh_hant": ""
+    },
+    {
+      "en": "Lucifabsinthe",
+      "zh": "路西法苦艾酒",
+      "zh_hant": ""
+    },
+    {
+      "en": "Belphemead",
+      "zh": "贝尔芬格蜂蜜酒",
+      "zh_hant": ""
+    },
+    {
+      "en": "Asmoretto",
+      "zh": "阿斯莫德杏仁酒",
+      "zh_hant": ""
+    },
+    {
+      "en": "Satavodka",
+      "zh": "撒旦伏特加",
+      "zh_hant": ""
+    },
+    {
+      "en": "Mammotreau",
+      "zh": "玛门君度",
+      "zh_hant": ""
+    },
+    {
+      "en": "Leviavit",
+      "zh": "利维坦阿夸维特",
+      "zh_hant": ""
+    },
+    {
+      "en": "Beelzebourbon",
+      "zh": "别西卜波本",
+      "zh_hant": ""
+    },
+    {
+      "en": "Astaquila",
+      "zh": "阿斯塔龙舌兰",
+      "zh_hant": ""
+    }
+  ],
+  "EndingCall": [
+    {
+      "en": "PERDITION",
+      "zh": "永劫沉沦",
+      "zh_hant": ""
+    },
+    {
+      "en": "LANETLENME",
+      "zh": "「這樣就能永遠在一起了，對吧？」",
+      "zh_hant": ""
+    },
+    {
+      "en": "LUSSURIA",
+      "zh": "为你沉醉",
+      "zh_hant": ""
+    },
+    {
+      "en": "LUJURIA",
+      "zh": "「你太沉醉於我了吧？」",
+      "zh_hant": ""
+    },
+    {
+      "en": "RIVEDER LE STELLE",
+      "zh": "重见繁星",
+      "zh_hant": "重見星辰"
+    },
+    {
+      "en": "VOLVER A VER LAS ESTRELLAS",
+      "zh": "「地獄在等著你喔。」",
+      "zh_hant": ""
+    },
+    {
+      "en": "COCYTUS",
+      "zh": "极寒冰狱",
+      "zh_hant": ""
+    },
+    {
+      "en": "COCITO",
+      "zh": "「沒關係。我會用我的愛替你覆蓋掉的。」",
+      "zh_hant": ""
+    },
+    {
+      "en": "DARLING DIED",
+      "zh": "甜心已死",
+      "zh_hant": ""
+    },
+    {
+      "en": "MORTE DEL TESORO",
+      "zh": "「對不起。我會把地板好好打掃乾淨的。」",
+      "zh_hant": ""
+    },
+    {
+      "en": "SELF-POLLUTION",
+      "zh": "自我亵渎",
+      "zh_hant": ""
+    },
+    {
+      "en": "AUTOCONTAMINAZIONE",
+      "zh": "「不准自己一個人先去啦！」",
+      "zh_hant": ""
+    },
+    {
+      "en": "VASO DI PANDORA",
+      "zh": "「死掉，然後忘了吧。」",
+      "zh_hant": ""
+    },
+    {
+      "en": "GODDESS REGAINED",
+      "zh": "女神重临",
+      "zh_hant": ""
+    },
+    {
+      "en": "DEA RITROVATA",
+      "zh": "「掰掰。」",
+      "zh_hant": ""
+    },
+    {
+      "en": "PARADISE LOST",
+      "zh": "失乐园",
+      "zh_hant": ""
+    },
+    {
+      "en": "KAYIP CENNET",
+      "zh": "「讓我們永～遠、永～～遠在一起吧。」",
+      "zh_hant": ""
+    },
+    {
+      "en": "A TOAST TO HELL",
+      "zh": "为地狱干杯",
+      "zh_hant": "為地獄乾杯"
+    },
+    {
+      "en": "UN BRINDIS POR EL INFIERNO",
+      "zh": "「享受夠地獄了嗎？」",
+      "zh_hant": ""
+    }
+  ],
+  "Event": [
+    {
+      "en": "zh-hant",
+      "zh": "这边哦。",
+      "zh_hant": "在這邊喔。"
+    },
+    {
+      "en": "Tamam",
+      "zh": "拒绝",
+      "zh_hant": ""
+    },
+    {
+      "en": "Reddet",
+      "zh": "——那么，死上一次也没什么吧？",
+      "zh_hant": ""
+    },
+    {
+      "en": "Voglio brindare ancora",
+      "zh": "已经喝够了",
+      "zh_hant": ""
+    },
+    {
+      "en": "Ich will nicht mehr",
+      "zh": "……所以说啊……",
+      "zh_hant": ""
+    },
+    {
+      "en": "Something that unlocks it",
+      "zh": "是用于开启之物",
+      "zh_hant": "開啟命運之物"
+    },
+    {
+      "en": "Something that seals it away",
+      "zh": "是用于关闭之物",
+      "zh_hant": ""
+    },
+    {
+      "en": "Qualcosa che chiude",
+      "zh": "想和梵那个",
+      "zh_hant": ""
+    },
+    {
+      "en": "Quero fazer com Femme",
+      "zh": "——这种钥匙，压根就不需要对吧？",
+      "zh_hant": ""
+    },
+    {
+      "en": "Quero a chave",
+      "zh": "我——可没打算让你活着回去。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Go back to the bar",
+      "zh": "返回酒吧",
+      "zh_hant": ""
+    },
+    {
+      "en": "Stay here a little longer",
+      "zh": "继续留在这里",
+      "zh_hant": "繼續待在這裡"
+    },
+    {
+      "en": "Biraz daha burada kal",
+      "zh": "亲爱的，做了个好梦吗？",
+      "zh_hant": "達令，做了個好夢嗎？"
+    },
+    {
+      "en": "Devam etmek istiyorum",
+      "zh": "想开门",
+      "zh_hant": "想打開門"
+    },
+    {
+      "en": "Voglio aprire la porta",
+      "zh": "想封闭地狱",
+      "zh_hant": ""
+    },
+    {
+      "en": "Cehennemi kapatmak istiyorum",
+      "zh": "啊哈哈，亲爱的真是的……",
+      "zh_hant": ""
+    },
+    {
+      "en": "Swallow the pain of reality",
+      "zh": "吞下现实的痛苦",
+      "zh_hant": "吞下現實的痛苦"
+    },
+    {
+      "en": "Fear the pain of reality",
+      "zh": "畏惧现实的痛苦",
+      "zh_hant": "畏懼現實的痛苦"
+    },
+    {
+      "en": "Temerle al dolor de la realidad",
+      "zh": "大丈夫",
+      "zh_hant": ""
+    },
+    {
+      "en": "Close Hell",
+      "zh": "封闭地狱",
+      "zh_hant": ""
+    },
+    {
+      "en": "Keep Toasting",
+      "zh": "继续干杯",
+      "zh_hant": ""
+    },
+    {
+      "en": "Continua a brindare",
+      "zh": "真的要这样选择吗？",
+      "zh_hant": "你真的要選這個嗎？"
+    },
+    {
+      "en": "Sorun yok",
+      "zh": "重新考虑",
+      "zh_hant": ""
+    },
+    {
+      "en": "Ci ripenso",
+      "zh": "亲爱的。我啊……",
+      "zh_hant": ""
+    }
+  ],
+  "FamRule": [
+    {
+      "en": "Got Something Fun",
+      "zh": "我这有个好玩的哦",
+      "zh_hant": "有個有趣的東西喔。"
+    },
+    {
+      "en": "Ho qualcosa di bello",
+      "zh": "将魂灵之水（度数9）的酒瓶加入酒单。",
+      "zh_hant": "將生命之水（濃度9）的酒瓶加入菜單。"
+    },
+    {
+      "en": "Double",
+      "zh": "双倍",
+      "zh_hant": ""
+    },
+    {
+      "en": "Triple",
+      "zh": "三倍",
+      "zh_hant": ""
+    },
+    {
+      "en": "Water Chaser",
+      "zh": "酒后水",
+      "zh_hant": ""
+    },
+    {
+      "en": "Hellspirytus",
+      "zh": "地狱生命之水",
+      "zh_hant": ""
+    },
+    {
+      "en": "Inferno Seven",
+      "zh": "炼狱七宗罪",
+      "zh_hant": ""
+    },
+    {
+      "en": "Cehennem Yedilisi",
+      "zh": "特殊酒出现的概率变为2倍。",
+      "zh_hant": "特殊酒的出現機率變為2倍。"
+    },
+    {
+      "en": "Astaquila",
+      "zh": "阿斯塔龙舌兰",
+      "zh_hant": ""
+    },
+    {
+      "en": "Chaos Trick",
+      "zh": "混沌诡计",
+      "zh_hant": ""
+    },
+    {
+      "en": "Sudden Death",
+      "zh": "殊死一搏",
+      "zh_hant": ""
+    },
+    {
+      "en": "Morte improvvisa",
+      "zh": "令候选酒瓶中只剩度数5及以上的酒。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Brain Fog",
+      "zh": "脑雾",
+      "zh_hant": ""
+    },
+    {
+      "en": "Beyin Sisi",
+      "zh": "使用酒证卡所需醉酒度+20",
+      "zh_hant": ""
+    },
+    {
+      "en": "Armageddon",
+      "zh": "末日决战",
+      "zh_hant": ""
+    },
+    {
+      "en": "Armagedom",
+      "zh": "制限",
+      "zh_hant": ""
+    },
+    {
+      "en": "Limit",
+      "zh": "限制",
+      "zh_hant": ""
+    },
+    {
+      "en": "Restrizione",
+      "zh": "本回合只可使用1种随机的酒诡卡。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Editto demoniaco",
+      "zh": "梵的醉酒度会按所饮之酒的度数减少。",
+      "zh_hant": "法姆的醉意值會依所喝之酒的酒精濃度減少。"
+    },
+    {
+      "en": "Last Call",
+      "zh": "终杯宣告",
+      "zh_hant": ""
+    },
+    {
+      "en": "Hangover",
+      "zh": "宿醉",
+      "zh_hant": ""
+    },
+    {
+      "en": "Blind Shuffle",
+      "zh": "障眼洗牌",
+      "zh_hant": ""
+    },
+    {
+      "en": "Mescolata alla cieca",
+      "zh": "将所有可使用的酒诡卡变为背面朝上并随机排列。",
+      "zh_hant": "可使用的醉酒把戲卡會隨機排列並翻為背面。"
+    },
+    {
+      "en": "Benedizione di Femme",
+      "zh": "若不喝度数比梵更高的酒，玩家的醉酒度上限就会降低10点。",
+      "zh_hant": "若不喝濃度比法姆更高的酒，玩家的醉意值上限就會降低10點。"
+    },
+    {
+      "en": "Yasak",
+      "zh": "仅限本回合内，随机手牌将被禁用。",
+      "zh_hant": "僅限本回合，手牌會隨機被禁止使用。"
+    },
+    {
+      "en": "Trick Tax",
+      "zh": "诡计税",
+      "zh_hant": ""
+    },
+    {
+      "en": "Hile Vergisi",
+      "zh": "使用酒诡卡将需要消耗硬币。",
+      "zh_hant": ""
+    }
+  ],
+  "Help": [
+    {
+      "en": "zh-hant",
+      "zh": "俄罗斯轮盘赌豪饮生存战",
+      "zh_hant": ""
+    },
+    {
+      "en": "Drunken Deception Cards",
+      "zh": "酒诡卡",
+      "zh_hant": ""
+    },
+    {
+      "en": "Cartas de Truco de Ebriedad",
+      "zh": "必须满足牌面标明的醉酒度要求才能使用卡牌。确认好卡牌效果和醉酒度要求后，在选择酒杯前使用吧。用醉鬼的坏点子搅乱这场对决吧！",
+      "zh_hant": "使用卡片前，必須滿足卡面標示的所需醉意值。確認效果和所需醉意值後，在選擇酒杯前使用。靠醉鬼的壞點子攪亂這場對決吧！"
+    },
+    {
+      "en": "Coins",
+      "zh": "硬币",
+      "zh_hant": ""
+    },
+    {
+      "en": "Jetonlar",
+      "zh": "獲得的數量會隨勝負結果和酒的組合改變。除了用來「交換」，強化你的「靈魂」時也少不了它。有硬幣能使鬼推磨！",
+      "zh_hant": ""
+    },
+    {
+      "en": "Femme Hilesi",
+      "zh": "法姆每喝下3杯酒，就會發動惡魔之力改寫規則。先確認效果，如果不喜歡這個把戲，就花硬幣「交換」吧！",
+      "zh_hant": ""
+    },
+    {
+      "en": "LEVEL",
+      "zh": "等级",
+      "zh_hant": ""
+    }
+  ],
+  "Item": [
+    {
+      "en": "Silver Key",
+      "zh": "白银之钥",
+      "zh_hant": ""
+    },
+    {
+      "en": "Llave de plata",
+      "zh": "罪恶之钥。开启和关闭地狱之物。",
+      "zh_hant": "罪孽之鑰。開啟地獄、封閉地獄之物。"
+    },
+    {
+      "en": "Golden Key",
+      "zh": "黄金之钥",
+      "zh_hant": ""
+    },
+    {
+      "en": "Llave de oro",
+      "zh": "赦免之钥。开启和关闭地狱之物。",
+      "zh_hant": "赦免之鑰。開啟地獄、封閉地獄之物。"
+    },
+    {
+      "en": "Goddess Fragment",
+      "zh": "女神碎片",
+      "zh_hant": ""
+    },
+    {
+      "en": "Frammento della dea",
+      "zh": "母性存在之钥。封印恶魔、解放女神之物。",
+      "zh_hant": "母性存在之鑰。封閉惡魔、開啟女神之物。"
+    },
+    {
+      "en": "Bunny",
+      "zh": "兔子",
+      "zh_hant": ""
+    },
+    {
+      "en": "The Restroom",
+      "zh": "厕所",
+      "zh_hant": ""
+    },
+    {
+      "en": "Femme Soule",
+      "zh": "梵·醺儿",
+      "zh_hant": ""
+    },
+    {
+      "en": "Darling",
+      "zh": "亲爱的",
+      "zh_hant": ""
+    },
+    {
+      "en": "Pandemonium",
+      "zh": "万魔殿",
+      "zh_hant": ""
+    },
+    {
+      "en": "Souls",
+      "zh": "灵魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Ruh",
+      "zh": "地獄",
+      "zh_hant": ""
+    },
+    {
+      "en": "Hell",
+      "zh": "地狱",
+      "zh_hant": ""
+    },
+    {
+      "en": "Cehennem",
+      "zh": "絵画",
+      "zh_hant": ""
+    },
+    {
+      "en": "Paintings",
+      "zh": "画作",
+      "zh_hant": ""
+    },
+    {
+      "en": "Cursed Soul",
+      "zh": "受诅咒之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Key",
+      "zh": "钥匙",
+      "zh_hant": ""
+    },
+    {
+      "en": "Anahtar",
+      "zh": "梵·醺儿的秘密",
+      "zh_hant": ""
+    },
+    {
+      "en": "Il segreto di Femme Soule",
+      "zh": "梵·醺儿的笔记",
+      "zh_hant": ""
+    },
+    {
+      "en": "Lustful Soul",
+      "zh": "色欲之魂",
+      "zh_hant": ""
+    }
+  ],
+  "Past": [
+    {
+      "en": "zh-hant",
+      "zh": "人类是不幸的。",
+      "zh_hant": ""
+    }
+  ],
+  "SoulsSkill": [
+    {
+      "en": "zh-hant",
+      "zh": "下一局，地獄之酒「路西法苦艾酒」的出現機率提升。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Cimrinin Ruhu",
+      "zh": "在下一局中，「硬幣」的獲得量變為2倍。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Intolerant Soul",
+      "zh": "拒绝之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Reddeden Ruh",
+      "zh": "在下一局中，每回合可免費多執行1次「交換」。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Alma ebria",
+      "zh": "在下一局中，「醉意值上限」+6。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Blessed Soul",
+      "zh": "受祝福之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Benevolent Soul",
+      "zh": "慈爱之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Merhametli Ruh",
+      "zh": "「醉意值上限」+5。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Hopeful Soul",
+      "zh": "希望之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Faithful Soul",
+      "zh": "信仰之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Prudent Soul",
+      "zh": "深思之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Just Soul",
+      "zh": "正义之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Courageous Soul",
+      "zh": "勇气之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Disciplined Soul",
+      "zh": "秩序之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Silver Soul",
+      "zh": "白银之魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Golden Soul",
+      "zh": "黄金之魂",
+      "zh_hant": ""
+    }
+  ],
+  "System": [
+    {
+      "en": "zh-Hant",
+      "zh": "契約成立。",
+      "zh_hant": ""
+    },
+    {
+      "en": "A que prefieres ir al Infierno conmigo que quedarte en la realidad",
+      "zh": "设置。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Oyeee",
+      "zh": "你怎么了？",
+      "zh_hant": ""
+    },
+    {
+      "en": "Drunken Goddess Reflux",
+      "zh": "酒鬼女神的酒诡",
+      "zh_hant": ""
+    },
+    {
+      "en": "DEMO",
+      "zh": "亲爱的——总之，先干杯吧！",
+      "zh_hant": ""
+    }
+  ],
+  "Trick": [
+    {
+      "en": "Sober up with an ice pick",
+      "zh": "用冰锥醒酒",
+      "zh_hant": ""
+    },
+    {
+      "en": "Reduces intoxication by 3",
+      "zh": "醉酒度下降3",
+      "zh_hant": ""
+    },
+    {
+      "en": "Check",
+      "zh": "查验",
+      "zh_hant": ""
+    },
+    {
+      "en": "Kontrol",
+      "zh": "点燃火焰，辨认一只酒杯里酒的种类。",
+      "zh_hant": "點火，確認一個酒杯裡的內容物。"
+    },
+    {
+      "en": "Double-Fist",
+      "zh": "双杯双饮",
+      "zh_hant": ""
+    },
+    {
+      "en": "Cool Off",
+      "zh": "冷静",
+      "zh_hant": ""
+    },
+    {
+      "en": "Kendine Gel",
+      "zh": "恶魔的祝福",
+      "zh_hant": ""
+    },
+    {
+      "en": "Bell of Confusion",
+      "zh": "错乱之钟",
+      "zh_hant": ""
+    },
+    {
+      "en": "Breakthrough",
+      "zh": "碎杯破局",
+      "zh_hant": ""
+    },
+    {
+      "en": "Doping",
+      "zh": "兴奋剂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Dopaje",
+      "zh": "天国地獄",
+      "zh_hant": ""
+    },
+    {
+      "en": "Heaven or Hell",
+      "zh": "天堂地狱",
+      "zh_hant": ""
+    },
+    {
+      "en": "Cennet-Cehennem",
+      "zh": "抛一枚硬币，视其正反，将一杯酒变为水或地狱生命之水。",
+      "zh_hant": "依投擲硬幣的正反面，將一個酒杯變為水或地獄生命之水。"
+    },
+    {
+      "en": "Pukey Kiss",
+      "zh": "呕吐之吻",
+      "zh_hant": ""
+    },
+    {
+      "en": "Bacio vomitoso",
+      "zh": "将本回合上升的全部醉酒度转移给梵·醺儿，并立即进入选杯阶段，下次抽牌后手牌清空。",
+      "zh_hant": "將本回合的醉意值上升量全部推給法姆・蘇爾，並立即進入選杯階段，下次抽牌後手牌清空。"
+    },
+    {
+      "en": "Resetting Shot",
+      "zh": "重置一饮",
+      "zh_hant": ""
+    },
+    {
+      "en": "Shot di reset",
+      "zh": "手牌中的酒诡卡变为可出现的随机卡牌。",
+      "zh_hant": "手牌中的醉酒把戲卡，會隨機變為其他可出現的卡片。"
+    }
+  ],
+  "Trophy": [
+    {
+      "en": "First Toast",
+      "zh": "初次干杯",
+      "zh_hant": ""
+    },
+    {
+      "en": "Il primo brindisi",
+      "zh": "亲爱的，你的第一次被我夺走了哦。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Pukey",
+      "zh": "吐个痛快",
+      "zh_hant": ""
+    },
+    {
+      "en": "Kusmuk",
+      "zh": "呕……呕……",
+      "zh_hant": ""
+    },
+    {
+      "en": "Drunken Deception",
+      "zh": "酒诡",
+      "zh_hant": ""
+    },
+    {
+      "en": "Truco de Ebriedad",
+      "zh": "你想怎么玩我都陪你哦。",
+      "zh_hant": ""
+    },
+    {
+      "en": "PERDITION",
+      "zh": "永劫沉沦",
+      "zh_hant": ""
+    },
+    {
+      "en": "LANETLENME",
+      "zh": "这样就能永远在一起了吧？",
+      "zh_hant": "這樣就能永遠在一起了，對吧？"
+    },
+    {
+      "en": "LUSSURIA",
+      "zh": "为你沉醉",
+      "zh_hant": ""
+    },
+    {
+      "en": "LUJURIA",
+      "zh": "你对我太沉醉了吧？",
+      "zh_hant": "你太沉醉於我了吧？"
+    },
+    {
+      "en": "RIVEDER LE STELLE",
+      "zh": "重见繁星",
+      "zh_hant": "重見星辰"
+    },
+    {
+      "en": "VOLVER A VER LAS ESTRELLAS",
+      "zh": "地狱，可一直在等着你呢。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Sono dentro",
+      "zh": "我会用我的爱，好～好帮你消毒的～",
+      "zh_hant": "我會用我的愛，幫你好好消毒的。"
+    },
+    {
+      "en": "DARLING DIED",
+      "zh": "甜心已死",
+      "zh_hant": ""
+    },
+    {
+      "en": "MORTE DEL TESORO",
+      "zh": "……是、是我让你喝太多了……吗……？",
+      "zh_hant": ""
+    },
+    {
+      "en": "SELF-POLLUTION",
+      "zh": "自我亵渎",
+      "zh_hant": ""
+    },
+    {
+      "en": "AUTOCONTAMINAZIONE",
+      "zh": "自己一个人先升天，未免有点太逊了吧？",
+      "zh_hant": "自己一個人先去了，感覺有點遜耶？"
+    },
+    {
+      "en": "VASO DI PANDORA",
+      "zh": "死掉，然后把这一切都忘掉吧。",
+      "zh_hant": "死掉，然後忘了吧。"
+    },
+    {
+      "en": "GODDESS REGAINED",
+      "zh": "女神重临",
+      "zh_hant": ""
+    },
+    {
+      "en": "DEA RITROVATA",
+      "zh": "拜拜。",
+      "zh_hant": ""
+    },
+    {
+      "en": "PARADISE LOST",
+      "zh": "失乐园",
+      "zh_hant": ""
+    },
+    {
+      "en": "Lucifabsinthe",
+      "zh": "路西法苦艾酒",
+      "zh_hant": ""
+    },
+    {
+      "en": "Lusifabsent",
+      "zh": "天堂也好，地狱也罢，全凭亲爱的心意哦。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Mammotreau",
+      "zh": "玛门君度",
+      "zh_hant": ""
+    },
+    {
+      "en": "Mamontreau",
+      "zh": "开始想做点更刺激的事了吧？",
+      "zh_hant": "開始想做更刺激的事了吧？"
+    },
+    {
+      "en": "Asmoretto",
+      "zh": "阿斯莫德杏仁酒",
+      "zh_hant": ""
+    },
+    {
+      "en": "Asmoret",
+      "zh": "爱会宽恕一切罪孽哦。",
+      "zh_hant": "愛會寬恕一切罪孽。"
+    },
+    {
+      "en": "Leviavit",
+      "zh": "利维坦阿夸维特",
+      "zh_hant": ""
+    },
+    {
+      "en": "Leviavite",
+      "zh": "把一切全都吐出来，痛快一下吧？",
+      "zh_hant": "全部吐出來，痛快一下吧？"
+    },
+    {
+      "en": "Beelzebourbon",
+      "zh": "别西卜波本",
+      "zh_hant": ""
+    },
+    {
+      "en": "Belzebabon",
+      "zh": "一般做法已经没法满足你的身体了呢。",
+      "zh_hant": "你的身體已經無法滿足於普通的酒了呢。"
+    },
+    {
+      "en": "Satavodka",
+      "zh": "撒旦伏特加",
+      "zh_hant": ""
+    },
+    {
+      "en": "Satanvodka",
+      "zh": "亲爱的，把你的烦躁全部发泄在我身上就好哦。",
+      "zh_hant": "達令，可以把你的煩躁情緒全都發洩在我身上喔。"
+    },
+    {
+      "en": "Belphemead",
+      "zh": "贝尔芬格蜂蜜酒",
+      "zh_hant": ""
+    },
+    {
+      "en": "Belfemid",
+      "zh": "全～部交给我就好～",
+      "zh_hant": "你可以全～部都交給我喔。"
+    },
+    {
+      "en": "Hellspirytus",
+      "zh": "地狱生命之水",
+      "zh_hant": ""
+    },
+    {
+      "en": "Helspiritus",
+      "zh": "嘻嘻……因为我想快点让你升天嘛……",
+      "zh_hant": "呵呵……因為我想快點送你上路嘛。"
+    },
+    {
+      "en": "Astaquila",
+      "zh": "阿斯塔龙舌兰",
+      "zh_hant": ""
+    },
+    {
+      "en": "Astatekila",
+      "zh": "你可要好好负起把我灌醉的责任哦。",
+      "zh_hant": ""
+    },
+    {
+      "en": "Engagement Shot",
+      "zh": "订婚之杯",
+      "zh_hant": ""
+    },
+    {
+      "en": "Shot di fidanzamento",
+      "zh": "我在此起誓，会永远和亲爱的一起干杯哦。",
+      "zh_hant": "我發誓，要與達令永遠乾杯。"
+    },
+    {
+      "en": "Bad Buzz",
+      "zh": "烂醉",
+      "zh_hant": ""
+    },
+    {
+      "en": "Pukey Kiss",
+      "zh": "呕吐之吻",
+      "zh_hant": ""
+    },
+    {
+      "en": "Bacio vomitoso",
+      "zh": "等……等一下……接吻……？！",
+      "zh_hant": ""
+    },
+    {
+      "en": "One-Night Stand",
+      "zh": "共度一夜",
+      "zh_hant": ""
+    },
+    {
+      "en": "Tek Gecelik Macera",
+      "zh": "做了个好梦吗？",
+      "zh_hant": "做了個好夢嗎？"
+    },
+    {
+      "en": "Silver Key",
+      "zh": "白银之钥",
+      "zh_hant": ""
+    },
+    {
+      "en": "Golden Key",
+      "zh": "黄金之钥",
+      "zh_hant": ""
+    },
+    {
+      "en": "Goddess Fragment",
+      "zh": "女神碎片",
+      "zh_hant": ""
+    },
+    {
+      "en": "Bunny",
+      "zh": "兔子",
+      "zh_hant": ""
+    },
+    {
+      "en": "COCYTUS",
+      "zh": "极寒冰狱",
+      "zh_hant": ""
+    },
+    {
+      "en": "COCITO",
+      "zh": "把一切全都吐出来",
+      "zh_hant": "全都吐出來吧。"
+    },
+    {
+      "en": "DELIRIUM",
+      "zh": "谵妄",
+      "zh_hant": ""
+    },
+    {
+      "en": "DELIRIO",
+      "zh": "来吧，从这里开始才是真正的地狱哦？",
+      "zh_hant": "來吧，現在開始才是真正的地獄喔？"
+    },
+    {
+      "en": "Flat Broke",
+      "zh": "穷光蛋",
+      "zh_hant": ""
+    }
+  ],
+  "UI": [
+    {
+      "en": "Change",
+      "zh": "更改",
+      "zh_hant": "交換"
+    },
+    {
+      "en": "Lock In",
+      "zh": "就是它了",
+      "zh_hant": "用這個對決"
+    },
+    {
+      "en": "Pick a Shot",
+      "zh": "对决",
+      "zh_hant": "開始對決"
+    },
+    {
+      "en": "Challenge Bonus",
+      "zh": "挑战加成",
+      "zh_hant": ""
+    },
+    {
+      "en": "Meydan Okuma Bonusu",
+      "zh": "基準点",
+      "zh_hant": ""
+    },
+    {
+      "en": "Base Score",
+      "zh": "基础点数",
+      "zh_hant": ""
+    },
+    {
+      "en": "Temel Puan",
+      "zh": "同種",
+      "zh_hant": ""
+    },
+    {
+      "en": "Type Bonus",
+      "zh": "同类",
+      "zh_hant": ""
+    },
+    {
+      "en": "Stesso tipo",
+      "zh": "特殊酒",
+      "zh_hant": ""
+    },
+    {
+      "en": "Drunken Deception",
+      "zh": "酒诡",
+      "zh_hant": ""
+    },
+    {
+      "en": "Required Intoxication",
+      "zh": "醉酒度要求",
+      "zh_hant": ""
+    },
+    {
+      "en": "Livello di ebbrezza richiesto",
+      "zh": "使用不可",
+      "zh_hant": ""
+    },
+    {
+      "en": "Unavailable",
+      "zh": "无法使用",
+      "zh_hant": "無法使用"
+    },
+    {
+      "en": "Rule Change",
+      "zh": "更改规则",
+      "zh_hant": ""
+    },
+    {
+      "en": "Accept",
+      "zh": "接受",
+      "zh_hant": ""
+    },
+    {
+      "en": "Kabul et",
+      "zh": "梵诡",
+      "zh_hant": ""
+    },
+    {
+      "en": "Overkill Bonus",
+      "zh": "超醉加成",
+      "zh_hant": "過度灌醉獎勵"
+    },
+    {
+      "en": "Hand Size Limit Exceeded",
+      "zh": "超出手牌上限",
+      "zh_hant": "超過手牌上限"
+    },
+    {
+      "en": "Discard",
+      "zh": "弃牌",
+      "zh_hant": ""
+    },
+    {
+      "en": "View Status",
+      "zh": "查看状态",
+      "zh_hant": ""
+    },
+    {
+      "en": "Controlla la situazione",
+      "zh": "手札確認",
+      "zh_hant": ""
+    },
+    {
+      "en": "View Hand",
+      "zh": "查看手牌",
+      "zh_hant": ""
+    },
+    {
+      "en": "SETTINGS",
+      "zh": "设置",
+      "zh_hant": ""
+    },
+    {
+      "en": "AYARLAR",
+      "zh": "基本設定",
+      "zh_hant": ""
+    },
+    {
+      "en": "General Settings",
+      "zh": "常规设置",
+      "zh_hant": ""
+    },
+    {
+      "en": "Sound Settings",
+      "zh": "声音设置",
+      "zh_hant": ""
+    },
+    {
+      "en": "Impostazioni audio",
+      "zh": "言語設定",
+      "zh_hant": ""
+    },
+    {
+      "en": "Language Settings",
+      "zh": "语言设置",
+      "zh_hant": ""
+    },
+    {
+      "en": "Impostazioni lingua",
+      "zh": "更改常规设置",
+      "zh_hant": ""
+    },
+    {
+      "en": "Graphics Quality",
+      "zh": "画质设置",
+      "zh_hant": ""
+    },
+    {
+      "en": "Display Settings",
+      "zh": "显示设置",
+      "zh_hant": ""
+    },
+    {
+      "en": "Impostazioni schermo",
+      "zh": "解像度",
+      "zh_hant": ""
+    },
+    {
+      "en": "Resolution",
+      "zh": "分辨率",
+      "zh_hant": ""
+    },
+    {
+      "en": "Frame Rate",
+      "zh": "帧率",
+      "zh_hant": ""
+    },
+    {
+      "en": "Text Speed",
+      "zh": "文字速度",
+      "zh_hant": ""
+    },
+    {
+      "en": "Camera Sensitivity",
+      "zh": "镜头灵敏度",
+      "zh_hant": ""
+    },
+    {
+      "en": "Invert Camera",
+      "zh": "镜头反转",
+      "zh_hant": "鏡頭反轉"
+    },
+    {
+      "en": "Special Effects",
+      "zh": "特殊特效",
+      "zh_hant": ""
+    },
+    {
+      "en": "Effetti speciali",
+      "zh": "探索視野角",
+      "zh_hant": ""
+    },
+    {
+      "en": "Exploration FOV",
+      "zh": "探索视野",
+      "zh_hant": ""
+    },
+    {
+      "en": "Campo visivo",
+      "zh": "移動速度",
+      "zh_hant": ""
+    },
+    {
+      "en": "Movement Speed",
+      "zh": "移动速度",
+      "zh_hant": ""
+    },
+    {
+      "en": "Velocidad de movimiento",
+      "zh": "开启",
+      "zh_hant": "開啟"
+    },
+    {
+      "en": "Off",
+      "zh": "关闭",
+      "zh_hant": ""
+    },
+    {
+      "en": "Desactivado",
+      "zh": "全体音量",
+      "zh_hant": ""
+    },
+    {
+      "en": "Master Volume",
+      "zh": "总音量",
+      "zh_hant": ""
+    },
+    {
+      "en": "Music",
+      "zh": "背景音乐",
+      "zh_hant": ""
+    },
+    {
+      "en": "Sound Effects",
+      "zh": "音效",
+      "zh_hant": ""
+    },
+    {
+      "en": "Voice",
+      "zh": "语音",
+      "zh_hant": ""
+    },
+    {
+      "en": "Default",
+      "zh": "默认",
+      "zh_hant": ""
+    },
+    {
+      "en": "Predefinito",
+      "zh": "決定",
+      "zh_hant": ""
+    },
+    {
+      "en": "Confirm",
+      "zh": "确定",
+      "zh_hant": ""
+    },
+    {
+      "en": "Back",
+      "zh": "返回",
+      "zh_hant": ""
+    },
+    {
+      "en": "Geri",
+      "zh": "是否应用设置？",
+      "zh_hant": ""
+    },
+    {
+      "en": "New Game",
+      "zh": "新游戏",
+      "zh_hant": ""
+    },
+    {
+      "en": "Continue",
+      "zh": "继续游戏",
+      "zh_hant": ""
+    },
+    {
+      "en": "99 Showdowns in Hell",
+      "zh": "地狱的99场对决",
+      "zh_hant": ""
+    },
+    {
+      "en": "99 duelos en el Infierno",
+      "zh": "設定",
+      "zh_hant": ""
+    },
+    {
+      "en": "Quit Game",
+      "zh": "退出游戏",
+      "zh_hant": ""
+    },
+    {
+      "en": "Report a Bug",
+      "zh": "问题反馈",
+      "zh_hant": ""
+    },
+    {
+      "en": "CREDITS",
+      "zh": "制作人员",
+      "zh_hant": ""
+    },
+    {
+      "en": "Merch",
+      "zh": "周边",
+      "zh_hant": ""
+    },
+    {
+      "en": "streaming guidelines",
+      "zh": "直播相关规范",
+      "zh_hant": ""
+    },
+    {
+      "en": "Delete Save Data",
+      "zh": "删除存档",
+      "zh_hant": ""
+    },
+    {
+      "en": "Elimina i salvataggi",
+      "zh": "要删除存档吗？",
+      "zh_hant": ""
+    },
+    {
+      "en": "MENU",
+      "zh": "菜单",
+      "zh_hant": ""
+    },
+    {
+      "en": "Title Screen",
+      "zh": "标题画面",
+      "zh_hant": ""
+    },
+    {
+      "en": "LEVEL",
+      "zh": "等级",
+      "zh_hant": ""
+    },
+    {
+      "en": "Max Intoxication",
+      "zh": "醉酒度上限",
+      "zh_hant": ""
+    },
+    {
+      "en": "Limite di ebbrezza",
+      "zh": "剩余生命（蜡烛数）",
+      "zh_hant": "剩餘機會（蠟燭數）"
+    },
+    {
+      "en": "Starting Hand Size",
+      "zh": "初始手牌数",
+      "zh_hant": ""
+    },
+    {
+      "en": "Carte iniziali in mano",
+      "zh": "手札上限",
+      "zh_hant": ""
+    },
+    {
+      "en": "Max Hand Size",
+      "zh": "手牌上限",
+      "zh_hant": ""
+    },
+    {
+      "en": "Souls",
+      "zh": "灵魂",
+      "zh_hant": ""
+    },
+    {
+      "en": "Challenge Femme",
+      "zh": "和梵一决胜负",
+      "zh_hant": ""
+    },
+    {
+      "en": "Continue Exploring",
+      "zh": "继续探索",
+      "zh_hant": ""
+    },
+    {
+      "en": "Continua ad esplorare",
+      "zh": "陪我喝一杯",
+      "zh_hant": ""
+    },
+    {
+      "en": "Swallow",
+      "zh": "喝下",
+      "zh_hant": ""
+    },
+    {
+      "en": "Yut",
+      "zh": "不喝",
+      "zh_hant": ""
+    },
+    {
+      "en": "Non bere",
+      "zh": "確認",
+      "zh_hant": ""
+    },
+    {
+      "en": "Examine",
+      "zh": "查看",
+      "zh_hant": ""
+    },
+    {
+      "en": "Back to the Bar",
+      "zh": "返回吧台",
+      "zh_hant": ""
+    },
+    {
+      "en": "Torna al bancone",
+      "zh": "移動",
+      "zh_hant": ""
+    },
+    {
+      "en": "Move",
+      "zh": "移动",
+      "zh_hant": ""
+    },
+    {
+      "en": "Retry",
+      "zh": "重试",
+      "zh_hant": ""
+    },
+    {
+      "en": "Tekrar Dene",
+      "zh": "從上次繼續",
+      "zh_hant": ""
+    },
+    {
+      "en": "Skip",
+      "zh": "跳过",
+      "zh_hant": "略過"
+    },
+    {
+      "en": "Notes",
+      "zh": "笔记",
+      "zh_hant": ""
+    },
+    {
+      "en": "Choose",
+      "zh": "选吧",
+      "zh_hant": "選擇"
+    },
+    {
+      "en": "Talk",
+      "zh": "交谈",
+      "zh_hant": ""
+    },
+    {
+      "en": "Parla",
+      "zh": "梵呢？",
+      "zh_hant": ""
+    },
+    {
+      "en": "Read",
+      "zh": "阅读",
+      "zh_hant": "閱讀"
+    },
+    {
+      "en": "Cancel",
+      "zh": "放弃",
+      "zh_hant": ""
+    },
+    {
+      "en": "Lascia perdere",
+      "zh": "来自地狱酒吧的请求",
+      "zh_hant": "來自地獄酒吧的請求"
+    },
+    {
+      "en": "Un pedido del bar del Infierno",
+      "zh": "在兔子所在之处发现了笔记。",
+      "zh_hant": "在兔子所在的地方發現了一張筆記。"
+    },
+    {
+      "en": "English",
+      "zh": "日本語",
+      "zh_hant": ""
+    },
+    {
+      "en": "Keyboard",
+      "zh": "键盘",
+      "zh_hant": ""
+    },
+    {
+      "en": "WINDOWED",
+      "zh": "窗口模式",
+      "zh_hant": ""
+    },
+    {
+      "en": "FULLSCREEN",
+      "zh": "全屏",
+      "zh_hant": ""
+    },
+    {
+      "en": "BORDERLESS",
+      "zh": "无边框",
+      "zh_hant": "無邊框"
+    },
+    {
+      "en": "60 FPS",
+      "zh": "垂直同期",
+      "zh_hant": ""
+    },
+    {
+      "en": "V-Sync",
+      "zh": "垂直同步",
+      "zh_hant": ""
+    },
+    {
+      "en": "Normal",
+      "zh": "普通",
+      "zh_hant": ""
+    },
+    {
+      "en": "MAX",
+      "zh": "最大",
+      "zh_hant": ""
+    },
+    {
+      "en": "Autosave Complete",
+      "zh": "自动保存完成",
+      "zh_hant": ""
+    },
+    {
+      "en": "Salvataggio automatico completato",
+      "zh": "難易度",
+      "zh_hant": ""
+    },
+    {
+      "en": "Difficulty",
+      "zh": "难度",
+      "zh_hant": ""
+    },
+    {
+      "en": "Zorluk",
+      "zh": "【纯饮】",
+      "zh_hant": ""
+    },
+    {
+      "en": "Challenge the Next Round",
+      "zh": "挑战下一轮",
+      "zh_hant": ""
+    },
+    {
+      "en": "Sonraki raunta meydan oku",
+      "zh": "挑战5轮后的对局（400硬币）",
+      "zh_hant": "挑戰5局之後（400硬幣）"
+    },
+    {
+      "en": "The Demon of Drink",
+      "zh": "酒魔",
+      "zh_hant": ""
+    },
+    {
+      "en": "La Diablesa del Alcohol",
+      "zh": "腐敗",
+      "zh_hant": ""
+    },
+    {
+      "en": "Decay",
+      "zh": "腐败",
+      "zh_hant": ""
+    },
+    {
+      "en": "Goddess of Fertility",
+      "zh": "丰饶女神",
+      "zh_hant": ""
+    },
+    {
+      "en": "Change the Mood",
+      "zh": "换个气氛",
+      "zh_hant": "換個氣氛"
+    },
+    {
+      "en": "Breezy Mood",
+      "zh": "轻快氛围",
+      "zh_hant": ""
+    },
+    {
+      "en": "Hellish Mood",
+      "zh": "地狱氛围",
+      "zh_hant": ""
+    },
+    {
+      "en": "Solemn Mood",
+      "zh": "庄严氛围",
+      "zh_hant": ""
+    },
+    {
+      "en": "Wild Vibe",
+      "zh": "混乱氛围",
+      "zh_hant": ""
+    },
+    {
+      "en": "Challenging Mood",
+      "zh": "挑战氛围",
+      "zh_hant": ""
+    },
+    {
+      "en": "Atmosfera impegnativa",
+      "zh": "是否跳过过场？",
+      "zh_hant": "要跳過過場嗎？"
+    }
+  ]
+}

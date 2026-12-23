@@ -1,0 +1,264 @@
+面白いものがあるんだ
+我这有个好玩的哦
+有個有趣的東西喔。
+Mam Coś Ciekawego
+İlginç bir şeyim var
+スピリトゥム（度数9）のボトルをメニューに加える
+将魂灵之水（度数9）的酒瓶加入酒单。
+將生命之水（濃度9）的酒瓶加入菜單。
+Ajoute une bouteille de Spiritum (degré 9) au menu.
+Fügt eine Flasche Spiritum (Alkoholstärke 9) zum Menü hinzu.
+Adiciona uma garrafa de Spiritum (teor alcoólico: 9) ao menu.
+Añade al menú una botella de Spiritum (graduación 9).
+Agrega una botella de Spiritum (graduación 9) al menú.
+Aggiunge al menù una bottiglia di Spiritum (gradazione 9).
+Menüye Spiritum (alkol oranı 9) şişesi ekler.
+双倍
+雙倍
+Çift
+得られるコインと消費するコイン、お酒の度数がすべて2倍になる ファムトリック発動までのポイントも２倍進む
+获得的硬币、消耗的硬币以及酒的度数全部变为2倍。 朝触发梵诡的进度也会变为2倍。
+獲得的硬幣、消耗的硬幣與酒精濃度全部變為2倍。 朝向觸發法姆把戲的進度也會變為2倍。
+Les pièces gagnées et dépensées ainsi que le degré des alcools sont tous doublés. Les progrès vers l'activation des Règles de Femme sont eux aussi doublés.
+Die Anzahl der erhaltenen und ausgegebenen Münzen sowie die Alkoholstärke der Getränke werden verdoppelt. Der Fortschritt bis zur Auslösung des Femme-Tricks wird ebenfalls verdoppelt.
+Zdobywane monety, wydawane monety i moc trunków wzrastają dwukrotnie. Postęp do uruchomienia Sztuczki Femme również wzrasta dwukrotnie.
+Moedas ganhas, moedas gastas e teor alcoólico das bebidas: tudo dobra. O progresso para ativar o Truque de Femme também dobra.
+Las monedas que ganas y gastas y la graduación de las bebidas se multiplican por 2. El progreso para activar el Truco de Femme también se duplica.
+Se duplican las monedas que ganas, las monedas que gastas y la graduación de los licores. El progreso para activar el Truco de Femme Soule también se duplica.
+Hem kazanılan ve harcanan jetonlar hem de içkilerin alkol oranı 2 katına çıkar. Femme Hilesi'nin tetiklenmesine olan ilerleme de 2 katına çıkar.
+เหรียญที่ได้รับและเหรียญที่ใช้ ดีกรีของเหล้า ทั้งหมดเพิ่มเป็น 2 เท่า ความคืบหน้าในการใช้งานทริกของ Femme ก็เพิ่มเป็น 2 เท่าเช่นกัน
+三倍
+得られるコインと消費するコイン、お酒の度数がすべて3倍になる 次のターンにファムトリックが発動する
+获得的硬币、消耗的硬币以及酒的度数全部变为3倍。 下一回合将触发梵诡。
+獲得的硬幣、消耗的硬幣與酒精濃度全部變為3倍。 下一回合將觸發法姆把戲。
+Les pièces gagnées et dépensées ainsi que le degré des alcools sont tous triplés. Les Règles de Femme s'activeront au tour suivant.
+Die Anzahl der erhaltenen und ausgegebenen Münzen sowie die Alkoholstärke der Getränke werden verdreifacht. Im nächsten Zug wird der Femme-Trick ausgelöst.
+Zdobywane monety, wydawane monety i moc trunków wzrastają trzykrotnie. W następnej turze zostanie uruchomiona Sztuczka Femme.
+Moedas ganhas, moedas gastas e teor alcoólico das bebidas: tudo triplica. O Truque de Femme será ativado no próximo turno.
+Las monedas que ganas y gastas y la graduación de las bebidas se multiplican por 3. El Truco de Femme se activará en el próximo turno.
+Se triplican las monedas que ganas, las monedas que gastas y la graduación de los licores. El Truco de Femme Soule se activará en el próximo turno.
+Monete ottenute, monete spese e gradazione degli alcolici: tutto triplica. Il Trucco di Femme si attiverà al turno successivo.
+Hem kazanılan ve harcanan jetonlar hem de içkilerin alkol oranı 3 katına çıkar. Femme Hilesi bir sonraki turda tetiklenir.
+เหรียญที่ได้รับและเหรียญที่ใช้ ดีกรีของเหล้า ทั้งหมดเพิ่มเป็น 3 เท่า ทริกของ Femme จะเริ่มทำงานในตาถัดไป
+酒后水
+醒酒水
+Eşlikçi
+ボトル候補にお水が混ざる ※デフォルトの度数 -3
+候选酒瓶中会混入“水”。 ※默认度数为 -3。
+在酒瓶候補中混入水。 ※預設濃度 -3
+De l'Eau se mêle aux bouteilles proposées. * Degré par défaut : -3
+Wasser wird der Flaschenauswahl hinzugefügt. Standardstärke: -3
+Wśród butelek do wyboru pojawia się Woda. Uwaga: domyślna moc Wody to -3
+Inclui Água entre as garrafas que podem aparecer. * Teor alcoólico padrão: -3
+Se mezcla Agüita entre las botellas candidatas. * Graduación por defecto: -3
+Se agrega Agua a la selección de botellas. * Graduación predeterminada: -3
+Şişe adaylarına su karışır. * Varsayılan alkol oranı -3
+地狱生命之水
+地獄生命之水
+Höllenspiritus
+ボトル候補にヘルスピリタスが混ざる ※デフォルトの度数 9
+候选酒瓶中会混入“地狱生命之水”。 ※默认度数为 9。
+在酒瓶候補中混入地獄生命之水。 ※預設濃度 9
+Du Spirytus infernal se mêle aux bouteilles proposées. * Degré par défaut : 9
+Höllenspiritus wird der Flaschenauswahl hinzugefügt. Standardstärke: 9
+Wśród butelek do wyboru pojawia się Piekielny Spirytus. Uwaga: domyślna moc Piekielnego Spirytusu to 9
+Inclui Spirytuferno entre as garrafas que podem aparecer. * Teor alcoólico padrão: 9
+Se mezcla Infespyritus entre las botellas candidatas. * Graduación por defecto: 9
+Se agrega HellSpirytus a la selección de botellas. * Graduación predeterminada: 9
+Şişe adaylarına Helspiritus karışır. * Varsayılan alkol oranı 9
+炼狱七宗罪
+煉獄七杯
+Piekielna Siódemka
+特殊なお酒の出現確率が2倍になる
+特殊酒出现的概率变为2倍。
+特殊酒的出現機率變為2倍。
+La probabilité d'apparition des alcools spéciaux est doublée.
+Verdoppelt die Wahrscheinlichkeit, dass Spezialgetränke erscheinen.
+Szansa na pojawienie się specjalnych trunków wzrasta dwukrotnie.
+La probabilità che compaiano alcolici speciali raddoppia.
+Özel içkilerin çıkma ihtimali 2 katına çıkar.
+阿斯塔龙舌兰
+亞斯塔祿龍舌蘭
+ファムの酔い度が半減し、 ボトル候補に半減後の酔い度と同じ度数のアスタキーラが混ざる
+梵的醉酒度减半，候选酒瓶中会混入“阿斯塔龙舌兰”。 ※默认度数为梵减半后的醉酒度。
+法姆的醉意值減半，並在酒瓶候補中混入亞斯塔祿龍舌蘭。 ※預設濃度 與法姆減半後的醉意值相同
+Le niveau d'ivresse de Femme est réduit de moitié, et de l'Astaquila se mêle aux bouteilles proposées. * Degré par défaut : égal au niveau d'ivresse de Femme après cette réduction
+Femmes Trunkenheitsgrad wird halbiert, und Astarquila wird der Flaschenauswahl hinzugefügt. Standardstärke: entspricht Femmes halbiertem Trunkenheitsgrad.
+Poziom upicia Femme zostaje zmniejszony o połowę, a wśród butelek do wyboru pojawia się Tequila Astarota. Uwaga: domyślna moc trunku jest równa połowie poziomu upicia Femme
+A embriaguez de Femme é reduzida pela metade, e Astarquila passa a ser incluída entre as garrafas que podem aparecer. * Teor alcoólico padrão: igual à embriaguez de Femme após a redução.
+El nivel de cogorza de Femme se reduce a la mitad, y se mezcla Astaquila entre las botellas candidatas. * Graduación por defecto: igual al nivel de cogorza de Femme tras la reducción
+El nivel de ebriedad de Femme Soule se reduce a la mitad, y se agrega “Astatequila” a la selección de botellas. *Graduación por defecto: igual al nivel de ebriedad de Femme Soule tras la reducción.
+Femme'in sarhoşluk seviyesi yarıya iner ve şişe adaylarına Astatekila karışır. * Varsayılan alkol oranı, yarıya inen bu seviyeye eşittir.
+ระดับความเมาของ Femme จะลดลงครึ่งหนึ่ง และมีแอสตาเตกีลาปนอยู่ในขวดตัวเลือก * ดีกรีเริ่มต้นเท่ากับระดับความเมาของ Femme หลังลดลงครึ่งหนึ่ง
+混沌诡计
+混沌把戲
+Truco caótico
+手札の酩酊トリックカードがすべてランダムなものに変化する ※悪魔の肝臓と悪酔いは除く
+将手牌中的所有酒诡卡变为随机酒诡卡。 ※“恶魔之肝”与“烂醉”除外。
+手牌中的醉酒把戲卡全部隨機變化。 ※惡魔肝臟與惡醉除外。
+Toutes les cartes Techniques d'ivresse en main sont remplacées par des cartes aléatoires. * Sauf Foie du démon et Mauvaise cuite.
+Alle Rauschtrick-Karten auf der Hand werden durch zufällige Rauschtrick-Karten ersetzt. Außer „Dämonenleber“ und „Übler Rausch“.
+Wszystkie karty pijanych sztuczek w ręce zamieniają się na losowe. Uwaga: nie dotyczy to kart Wątroba Demona i Kac.
+Todas as cartas de truque ébrio na mão se transformam em outras aleatórias. * Exceto Fígado Demoníaco e Bebedeira Pesada.
+Todas las cartas de Truco de cierrabares de tu mano se convierten en otras aleatorias. * Excepto Hígado demoníaco y Mala borrachera.
+Todas las Cartas de Truco de Ebriedad de tu mano se convierten en otras al azar. *Excepto “Hígado del diablo” y “Mala borrachera”.
+Tutte le carte Trucco d’ebbrezza in mano si trasformano in carte casuali. Nota: escluse Fegato demoniaco e Brutta sbornia.
+Eldeki tüm sarhoşluk hilesi kartları rastgele kartlara dönüşür. * İblisin Karaciğeri ve Kötü Sarhoşluk hariç.
+殊死一搏
+殊死戰
+Nagła Śmierć
+Morte Súbita
+Muerte súbita
+Ani Ölüm
+ボトル候補が度数5以上のお酒だけになる
+令候选酒瓶中只剩度数5及以上的酒。
+酒瓶候補只剩下濃度5以上的酒。
+Seuls les alcools de degré 5 ou plus sont proposés.
+Die Flaschenauswahl besteht nur noch aus Getränken mit einer Stärke von mindestens 5.
+Do wyboru pozostają tylko trunki o mocy 5 lub wyższej.
+Só bebidas com teor alcoólico de 5 ou mais podem aparecer.
+Las botellas candidatas pasan a ser solo bebidas de graduación 5 o más.
+La selección de botellas se limita a licores de graduación 5 o más.
+Şişe adayları yalnızca alkol oranı 5 ve üzeri içkilerden oluşur.
+脑雾
+腦霧
+Brouillard cérébral
+Mgła Mózgowa
+Névoa Mental
+酩酊トリックカードの必要酔い度が+20される
+使用酒证卡所需醉酒度+20
+醉酒把戲卡的所需醉意值+20
+Erhöht den für Rauschtrick-Karten erforderlichen Trunkenheitsgrad um 20.
+A embriaguez necessária para usar cartas de truque de embriaguez aumenta em 20.
+Sarhoşluk hilesi kartlarının gereken sarhoşluk seviyesi 20 artar.
+末日决战
+哈米吉多頓
+Armagedón
+ボトル候補がお水とヘルスピリタスだけになる ※デフォルトの度数 -3 と 9
+令候选酒瓶中只剩“水”和“地狱生命之水”。 ※默认度数为 -3 和 9。
+酒瓶候補只剩下水與地獄生命之水。 ※預設濃度 -3 與 9
+Seuls l'Eau et le Spirytus infernal sont proposés. * Degrés par défaut : -3 et 9
+Die Flaschenauswahl besteht nur noch aus Wasser und Höllenspiritus. Standardstärken: -3 und 9.
+Do wyboru pozostają tylko Woda i Piekielny Spirytus. Uwaga: ich domyślna moc to -3 i 9
+Só Água e Spirytuferno podem aparecer. * Teor alcoólico padrão: -3 e 9.
+Las botellas candidatas pasan a ser solo Agüita y Infespyritus. * Graduación por defecto: -3 y 9
+La selección de botellas se limita a Agua y HellSpirytus. * Graduación predeterminada: -3 y 9
+Şişe adayları yalnızca su ve Helspiritus olur. * Varsayılan alkol oranları -3 ve 9
+制限
+限制
+Beschränkung
+Restrição
+Restricción
+Kısıtlama
+このターンに使えるトリックカードはランダムな一種類になる
+本回合只可使用1种随机的酒诡卡。
+本回合只能使用隨機一種醉酒把戲卡。
+Un seul type aléatoire de cartes Techniques d'ivresse peut être utilisé pendant ce tour.
+In diesem Zug können nur Rauschtrick-Karten eines zufälligen Typs verwendet werden.
+W tej turze można używać tylko jednego losowego rodzaju kart pijanych sztuczek.
+Neste turno, só é possível usar um tipo aleatório de carta de truque ébrio.
+In questo turno si può usare un solo tipo casuale di carta Trucco d'ebbrezza.
+Bu turda yalnızca rastgele bir tür sarhoşluk hilesi kartı kullanılabilir.
+悪魔のお触れ
+恶魔谕令
+惡魔諭令
+Décret démoniaque
+Erlass der Dämonin
+Decreto Demoníaco
+Edicto demoníaco
+İblisin Fermanı
+ファムの酔い度は、飲んだグラスの数字分だけマイナスされる
+梵的醉酒度会按所饮之酒的度数减少。
+法姆的醉意值會依所喝之酒的酒精濃度減少。
+Le niveau d'ivresse de Femme diminue du degré de l'alcool qu'elle boit.
+Femmes Trunkenheitsgrad sinkt um die Alkoholstärke des getrunkenen Getränks.
+A embriaguez de Femme diminui de acordo com o teor alcoólico da bebida consumida.
+El nivel de cogorza de Femme disminuye según la graduación de la bebida consumida.
+El nivel de ebriedad de Femme Soule disminuye según la graduación del licor consumido.
+Femme'in sarhoşluk seviyesi, içtiği içkinin alkol oranı kadar azalır.
+ระดับความเมาของ Femme จะลดลงตามดีกรีของเหล้าที่ดื่มเข้าไป
+終杯宣告
+终杯宣告
+Sentença Final
+Son Kadeh Hükmü
+ファムはオーバーキル（上限値 ＋10 ）でしか倒せない オーバーキルでない場合、上限値を超えても上限値 −6 の酔い度に戻る
+法姆只能被超醉（超过醉酒度上限+10）打倒。 若非超醉，即使超过醉酒度上限，醉酒度也会恢复为醉酒度上限-6。
+法姆只能被過度灌醉（超過醉意值上限+10）打倒。 若非過度灌醉，即使超過醉意值上限，醉意值也會恢復為醉意值上限-6。
+Femme ne peut être vaincue que par un overkill (dépassement de la Limite d'ivresse de +10). Si ce n'est pas un overkill, en cas de dépassement, son niveau d'ivresse revient plutôt à Limite d'ivresse -6.
+Femme kann nur durch einen Overkill besiegt werden (Überschreitung des Maximaler Trunkenheitsgrad um +10). Ist es kein Overkill, wird der Trunkenheitsgrad bei Überschreitung stattdessen auf Maximaler Trunkenheitsgrad -6 zurückgesetzt.
+Femme można pokonać tylko przez overkill (przekroczenie Maksymalny poziom upicia o +10). Jeśli to nie overkill, przy przekroczeniu poziom upicia wraca do Maksymalny poziom upicia -6.
+Femme só pode ser derrotada com um Overkill (excedendo a Embriaguez máxima em +10). Se não for um Overkill, ao exceder o limite, a embriaguez volta para Embriaguez máxima -6.
+Femme solo puede ser derrotada con un Overkill (superando el Límite de cogorza en +10). Si no es un Overkill, al superar el límite, la cogorza vuelve a Límite de cogorza -6.
+Femme Soule solo puede ser derrotada con un Overkill (superando el Límite de ebriedad en +10). Si no es un Overkill, al superar el límite, la ebriedad vuelve a Límite de ebriedad -6.
+Femme può essere sconfitta solo con un overkill (superamento del Limite di ebbrezza di +10). Se non è un overkill, superando il limite l'ebbrezza torna invece a Limite di ebbrezza -6.
+Femme yalnızca bir Overkill ile yenilebilir (Azami Sarhoşluk Seviyesi'ni +10 aşarak). Overkill değilse, seviye aşılsa bile sarhoşluk Azami Sarhoşluk Seviyesi -6'ya döner.
+Femme จะถูกเอาชนะได้ด้วยโอเวอร์คิลเท่านั้น (เกินลิมิตระดับความเมา +10) หากไม่ใช่โอเวอร์คิล แม้จะเกินลิมิต ระดับความเมาจะกลับไปที่ลิมิตระดับความเมา -6
+宿醉
+Akşamdan Kalmalık
+手札のランダムなカードが悪酔いに変化する ※悪酔いは酔い度上昇値を増やす
+手牌中的随机卡牌变为“烂醉”。 ※“烂醉”会提高醉酒度上升量。
+手牌中隨機一張卡會變為惡醉。 ※惡醉會增加醉意值上升量。
+Une carte aléatoire de la main se transforme en Mauvaise cuite. * Mauvaise cuite accroît l'augmentation du niveau d'ivresse.
+Eine zufällige Karte auf der Hand wird in „Übler Rausch“ umgewandelt. „Übler Rausch“ verstärkt den Anstieg des Trunkenheitsgrads.
+Losowa karta w ręce zamienia się w kartę Kac. Uwaga: Kac zwiększa wzrost upicia.
+Uma carta aleatória da mão se transforma em Bebedeira Pesada. * Bebedeira Pesada eleva o aumento de embriaguez.
+Una carta al azar de tu mano se convierte en “Mala borrachera”. *“Mala borrachera” hace que tu ebriedad suba más.
+Eldeki rastgele bir kart Kötü Sarhoşluk'a dönüşür. * Kötü Sarhoşluk sarhoşluk artışını yükseltir.
+障眼洗牌
+盲洗牌
+Mélange à l'aveugle
+Baralho às Cegas
+Kör Karıştırma
+使用可能な酩酊トリックカードがランダムな配置で裏向きになる
+将所有可使用的酒诡卡变为背面朝上并随机排列。
+可使用的醉酒把戲卡會隨機排列並翻為背面。
+Les cartes Techniques d'ivresse utilisables sont retournées face cachée et disposées au hasard.
+Die einsetzbaren Rauschtrick-Karten werden verdeckt und zufällig angeordnet.
+Dostępne karty pijanych sztuczek zostają odwrócone rewersem do góry w losowej kolejności.
+As cartas de truque ébrio utilizáveis ficam viradas para baixo em posições aleatórias.
+Le carte Trucco d’ebbrezza utilizzabili vengono disposte a caso e coperte.
+Kullanılabilir sarhoşluk hilesi kartları rastgele dizilerek ters çevrilir.
+ファムの祝福
+梵的祝福
+法姆的祝福
+Bénédiction de Femme
+Błogosławieństwo
+Bênção de Femme
+Bendición de Femme
+Femme’in Kutsaması
+พรของ Femme
+ファムよりも強いお酒を飲まないとプレイヤーの酔い度上限は −10 される
+若不喝度数比梵更高的酒，玩家的醉酒度上限就会降低10点。
+若不喝濃度比法姆更高的酒，玩家的醉意值上限就會降低10點。
+Wenn du keinen stärkeren Alkohol als Femme trinkst, sinkt dein Maximaler Trunkenheitsgrad um 10.
+Jeśli nie wypijesz trunku mocniejszego niż ten, który wypiła Femme, twój Maksymalny poziom upicia spada o 10.
+Se você não beber uma bebida mais forte que a de Femme, sua Embriaguez máxima diminui em 10.
+Si no bebes una bebida más fuerte que la de Femme, tu Límite de cogorza disminuye en 10.
+Si no bebes un licor más fuerte que el de Femme Soule, tu Límite de ebriedad disminuye en 10.
+Se non bevi un alcolico più forte di quello di Femme, il tuo Limite di ebbrezza diminuisce di 10.
+Femme'inkinden daha güçlü bir içki içmezsen, Azami Sarhoşluk Seviyen 10 azalır.
+หากไม่ดื่มเหล้าที่มีดีกรีสูงกว่าของ Femme ลิมิตระดับความเมาของผู้เล่นจะลดลง 10
+禁止
+Proibição
+Prohibición
+このターンに限り手札がランダムに使用禁止になる
+仅限本回合内，随机手牌将被禁用。
+僅限本回合，手牌會隨機被禁止使用。
+In diesem Zug werden zufällig ausgewählte Handkarten gesperrt.
+W tej turze losowe karty w ręce zostają objęte zakazem użycia.
+Somente neste turno, cartas aleatórias da mão não podem ser usadas.
+Solo durante este turno, se prohíbe usar cartas de tu mano elegidas al azar.
+Yalnızca bu tur için eldeki kartlar rastgele yasaklanır.
+トリック税
+诡计税
+把戲稅
+酩酊トリックカードの使用にコインが必要になる
+使用酒诡卡将需要消耗硬币。
+使用醉酒把戲卡需要硬幣。
+L'utilisation des cartes Techniques d'ivresse coûte des pièces.
+Der Einsatz von Rauschtrick-Karten kostet Münzen.
+Użycie kart pijanych sztuczek wymaga monet.
+Usar cartas de truque ébrio passa a custar moedas.
+Necesitas “Monedas” para usar Cartas de Truco de Ebriedad.
+Per usare le carte Trucco d’ebbrezza servono monete.
+Sarhoşluk hilesi kartlarını kullanmak için jeton gerekir.

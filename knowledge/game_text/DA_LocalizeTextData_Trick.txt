@@ -1,0 +1,603 @@
+アイスピックで酔い覚まし
+用冰锥醒酒
+冰錐醒酒
+Dégrisement au pic à glace
+Ausnüchtern mit dem Eispickel
+Otrzeźwienie Szpikulcem do Lodu
+Buz Kıracağıyla Ayılma
+酔い度が3下がる
+醉酒度下降3
+醉意值降低3。
+Sarhoşluk seviyesi 3 düşer.
+ур. MAX
+Nv. MÁX
+查验
+檢查
+Vérification
+Inspeção
+Comprobación
+火をつけて、グラスひとつの中身を確認する
+点燃火焰，辨认一只酒杯里酒的种类。
+點火，確認一個酒杯裡的內容物。
+Allume une flamme pour vérifier le contenu d'un verre.
+Setzt ein Glas in Brand, um dessen Inhalt zu überprüfen.
+Podpal i sprawdź zawartość jednego kieliszka.
+Acende uma chama e revela o conteúdo de 1 copo.
+Dà fuoco a un bicchiere e ne rivela il contenuto.
+Ateşe tutarak bir bardağın içeriğini kontrol eder.
+火をつけて、グラスひとつの中身を確認する 30%の確率でランダムにもうひとつ確認する
+点燃火焰，辨认一只酒杯里酒的种类。 有30%的概率额外随机辨认出一杯酒。
+點火，確認一個酒杯裡的內容物。 有30%的機率隨機再確認一杯。
+Allume une flamme pour vérifier le contenu d'un verre. 30 % de chances d'en vérifier un autre au hasard.
+Setzt ein Glas in Brand, um dessen Inhalt zu überprüfen. Mit 30 % Wahrscheinlichkeit wird zufällig ein weiteres geprüft.
+Podpal i sprawdź zawartość jednego kieliszka. 30% szans na to, że losowo sprawdzisz jeszcze jeden.
+Acende uma chama e revela o conteúdo de 1 copo. Com 30% de chance, revela o conteúdo de outro copo aleatório.
+Dà fuoco a un bicchiere e ne rivela il contenuto. Con il 30% di probabilità ne rivela un altro a caso.
+Ateşe tutarak bir bardağın içeriğini kontrol eder. %30 ihtimalle rastgele bir bardağı daha kontrol eder.
+火をつけて、グラスひとつの中身を確認する 60%の確率でランダムにもうひとつ確認する
+点燃火焰，辨认一只酒杯里酒的种类。 有60%的概率额外随机辨认出一杯酒。
+點火，確認一個酒杯裡的內容物。 有60%的機率隨機再確認一杯。
+Allume une flamme pour vérifier le contenu d'un verre. 60 % de chances d'en vérifier un autre au hasard.
+Setzt ein Glas in Brand, um dessen Inhalt zu überprüfen. Mit 60 % Wahrscheinlichkeit wird zufällig ein weiteres geprüft.
+Podpal i sprawdź zawartość jednego kieliszka. 60% szans na to, że losowo sprawdzisz jeszcze jeden.
+Acende uma chama e revela o conteúdo de 1 copo. Com 60% de chance, revela o conteúdo de outro copo aleatório.
+Dà fuoco a un bicchiere e ne rivela il contenuto. Con il 60% di probabilità ne rivela un altro a caso.
+Ateşe tutarak bir bardağın içeriğini kontrol eder. %60 ihtimalle rastgele bir bardağı daha kontrol eder.
+火をつけて、グラスひとつの中身を確認する 90%の確率でランダムにもうひとつ確認する
+点燃火焰，辨认一只酒杯里酒的种类。 有90%的概率额外随机辨认出一杯酒。
+點火，確認一個酒杯裡的內容物。 有90%的機率隨機再確認一杯。
+Allume une flamme pour vérifier le contenu d'un verre. 90 % de chances d'en vérifier un autre au hasard.
+Setzt ein Glas in Brand, um dessen Inhalt zu überprüfen. Mit 90 % Wahrscheinlichkeit wird zufällig ein weiteres geprüft.
+Podpal i sprawdź zawartość jednego kieliszka. 90% szans na to, że losowo sprawdzisz jeszcze jeden.
+Acende uma chama e revela o conteúdo de 1 copo. Com 90% de chance, revela o conteúdo de outro copo aleatório.
+Dà fuoco a un bicchiere e ne rivela il contenuto. Con il 90% di probabilità ne rivela un altro a caso.
+Ateşe tutarak bir bardağın içeriğini kontrol eder. %90 ihtimalle rastgele bir bardağı daha kontrol eder.
+双杯双饮
+雙手
+Dwie Ręce
+Duas Mãos
+İki El
+グラスをふたつ選んで飲む ※使うと即座にグラス選択フェーズへ
+选定2杯酒饮用。 ※使用后立即进入选杯环节。
+選擇兩個酒杯並飲用。 ※使用後立即進入酒杯選擇階段。
+Permet de choisir et de boire deux verres. * Utiliser ceci fait passer immédiatement à la phase de sélection des verres.
+Wählt zwei Gläser und trinkt aus beiden. Bei Einsatz wird sofort zur Glasauswahlphase gewechselt.
+Wybierz i wypij dwa kieliszki. Uwaga: użycie natychmiast spowoduje przeniesienie do fazy wyboru kieliszków.
+Elige dos chupitos y bébetelos. * Al usarla, pasas de inmediato a la fase de elección de chupito.
+Elige dos vasos para beber. *Al usarlo, pasas de inmediato a la fase de selección de vasos.
+İki bardak seçip içer. * Kullanıldığında hemen bardak seçme aşamasına geçilir.
+グラスをふたつ選んで飲む。10%の確率で酔い度上昇値が半減する ※使うと即座にグラス選択フェーズへ
+选定2杯酒饮用，有10%的概率使醉酒度上升量减半。 ※使用后立即进入选杯环节。
+選擇兩個酒杯並飲用。有10%的機率使醉意值上升量減半。 ※使用後立即進入酒杯選擇階段。
+Permet de choisir et de boire deux verres. 10 % de chances de réduire de moitié l'augmentation du niveau d'ivresse. * Utiliser ceci fait passer immédiatement à la phase de sélection des verres.
+Wählt zwei Gläser und trinkt sie. Mit 10 % Wahrscheinlichkeit wird der Anstieg des Trunkenheitsgrads halbiert. * Bei Einsatz sofort zur Glasauswahl-Phase.
+Wybierz i wypij dwa kieliszki. 10% szans na to, że wzrost upicia zmniejszy się o połowę. Uwaga: użycie natychmiast spowoduje przeniesienie do fazy wyboru kieliszków.
+Elige dos chupitos y bébetelos. Con un 10 % de probabilidad, el aumento de cogorza se reduce a la mitad. * Al usarla, pasas de inmediato a la fase de elección de chupito.
+Elige dos vasos para beber. Tiene un 10% de probabilidad de reducir a la mitad el aumento de ebriedad. *Al usarlo, pasas de inmediato a la fase de selección de vasos.
+Permette di scegliere e bere due bicchieri. Con il 10% di probabilità l'incremento di ebbrezza è dimezzato. Nota: dopo l'uso si passa subito alla fase di scelta del bicchiere.
+İki bardak seçip içer. %10 ihtimalle sarhoşluk artışı yarıya iner. * Kullanıldığında hemen bardak seçme aşamasına geçilir.
+グラスをふたつ選んで飲む。25%の確率で酔い度上昇値が半減する ※使うと即座にグラス選択フェーズへ
+选定2杯酒饮用，有25%的概率使醉酒度上升量减半。 ※使用后立即进入选杯环节。
+選擇兩個酒杯並飲用。有25%的機率使醉意值上升量減半。 ※使用後立即進入酒杯選擇階段。
+Permet de choisir et de boire deux verres. 25 % de chances de réduire de moitié l'augmentation du niveau d'ivresse. * Utiliser ceci fait passer immédiatement à la phase de sélection des verres.
+Wählt zwei Gläser und trinkt sie. Mit 25 % Wahrscheinlichkeit wird der Anstieg des Trunkenheitsgrads halbiert. * Bei Einsatz sofort zur Glasauswahl-Phase.
+Wybierz i wypij dwa kieliszki. 25% szans na to, że wzrost upicia zmniejszy się o połowę. Uwaga: użycie natychmiast spowoduje przeniesienie do fazy wyboru kieliszków.
+Elige dos chupitos y bébetelos. Con un 25 % de probabilidad, el aumento de cogorza se reduce a la mitad. * Al usarla, pasas de inmediato a la fase de elección de chupito.
+Elige dos vasos para beber. Tiene un 25% de probabilidad de reducir a la mitad el aumento de ebriedad. *Al usarlo, pasas de inmediato a la fase de selección de vasos.
+Permette di scegliere e bere due bicchieri. Con il 25% di probabilità l'incremento di ebbrezza è dimezzato. Nota: dopo l'uso si passa subito alla fase di scelta del bicchiere.
+İki bardak seçip içer. %25 ihtimalle sarhoşluk artışı yarıya iner. * Kullanıldığında hemen bardak seçme aşamasına geçilir.
+グラスをふたつ選んで飲む。50%の確率で酔い度上昇値が半減する ※使うと即座にグラス選択フェーズへ
+选定2杯酒饮用，有50%的概率使醉酒度上升量减半。 ※使用后立即进入选杯环节。
+選擇兩個酒杯並飲用。有50%的機率使醉意值上升量減半。 ※使用後立即進入酒杯選擇階段。
+Permet de choisir et de boire deux verres. 50 % de chances de réduire de moitié l'augmentation du niveau d'ivresse. * Utiliser ceci fait passer immédiatement à la phase de sélection des verres.
+Wählt zwei Gläser und trinkt sie. Mit 50 % Wahrscheinlichkeit wird der Anstieg des Trunkenheitsgrads halbiert. * Bei Einsatz sofort zur Glasauswahl-Phase.
+Wybierz i wypij dwa kieliszki. 50% szans na to, że wzrost upicia zmniejszy się o połowę. Uwaga: użycie natychmiast spowoduje przeniesienie do fazy wyboru kieliszków.
+Elige dos chupitos y bébetelos. Con un 50 % de probabilidad, el aumento de cogorza se reduce a la mitad. * Al usarla, pasas de inmediato a la fase de elección de chupito.
+Elige dos vasos para beber. Tiene un 50% de probabilidad de reducir a la mitad el aumento de ebriedad. *Al usarlo, pasas de inmediato a la fase de selección de vasos.
+Permette di scegliere e bere due bicchieri. Con il 50% di probabilità l'incremento di ebbrezza è dimezzato. Nota: dopo l'uso si passa subito alla fase di scelta del bicchiere.
+İki bardak seçip içer. %50 ihtimalle sarhoşluk artışı yarıya iner. * Kullanıldığında hemen bardak seçme aşamasına geçilir.
+冷静
+醒酒
+Récupération
+Abkühlen
+Ochłonięcie
+Esfriar a Cabeça
+アイスピックでクールダウン 自分の酔い度を -8し、酔い度上限を恒常的に -3 する
+用冰锥来冷静一下。 自身醉酒度 -8，醉酒度上限 -3。
+用冰錐醒酒。 自身醉意值 -8、醉意值上限 -3。
+Récupération au pic à glace Niveau d'ivresse -8, limite d'ivresse -3
+Kühle dich mit einem Eispickel ab. Eigener Trunkenheitsgrad -8, maximaler Trunkenheitsgrad -3
+Ochłonięcie szpikulcem do lodu. Własny poziom upicia: -8, maksymalny poziom upicia: -3
+Alivia a embriaguez com um picador de gelo. Embriaguez: -8. Embriaguez máxima: -3.
+Enfriamiento con picahielos Tu nivel de cogorza -8, límite de cogorza -3
+Enfriamiento con picahielo Tu nivel de ebriedad: -8, Tu límite de ebriedad: -3
+Buz kıracağıyla kendine gel. Kendi sarhoşluk seviyen -8, azami sarhoşluk seviyen -3
+アイスピックでクールダウン 自分の酔い度を -8し、酔い度上限を恒常的に -2 する
+用冰锥来冷静一下。 自身醉酒度 -8，醉酒度上限 -2。
+用冰錐醒酒。 自身醉意值 -8、醉意值上限 -2。
+Récupération au pic à glace Niveau d'ivresse -8, limite d'ivresse -2
+Kühle dich mit einem Eispickel ab. Eigener Trunkenheitsgrad -8, maximaler Trunkenheitsgrad -2
+Ochłonięcie szpikulcem do lodu. Własny poziom upicia: -8, maksymalny poziom upicia: -2
+Alivia a embriaguez com um picador de gelo. Embriaguez: -8. Embriaguez máxima: -2.
+Enfriamiento con picahielos Tu nivel de cogorza -8, límite de cogorza -2
+Enfriamiento con picahielo Tu nivel de ebriedad: -8, Tu límite de ebriedad: -2
+Buz kıracağıyla kendine gel. Kendi sarhoşluk seviyen -8, azami sarhoşluk seviyen -2
+アイスピックでクールダウン 自分の酔い度を -8し、酔い度上限を恒常的に -1 する
+用冰锥来冷静一下。 自身醉酒度 -8，醉酒度上限 -1。
+用冰錐醒酒。 自身醉意值 -8、醉意值上限 -1。
+Récupération au pic à glace Niveau d'ivresse -8, limite d'ivresse -1
+Kühle dich mit einem Eispickel ab. Eigener Trunkenheitsgrad -8, maximaler Trunkenheitsgrad -1
+Ochłonięcie szpikulcem do lodu. Własny poziom upicia: -8, maksymalny poziom upicia: -1
+Alivia a embriaguez com um picador de gelo. Embriaguez: -8. Embriaguez máxima: -1.
+Enfriamiento con picahielos Tu nivel de cogorza -8, límite de cogorza -1
+Enfriamiento con picahielo Tu nivel de ebriedad: -8, Tu límite de ebriedad: -1
+Buz kıracağıyla kendine gel. Kendi sarhoşluk seviyen -8, azami sarhoşluk seviyen -1
+アイスピックでクールダウン 自分の酔い度を -10し、酔い度上限を恒常的に -1 する
+用冰锥来冷静一下。 自身醉酒度 -10，醉酒度上限 -1。
+用冰錐醒酒。 自身醉意值 -10、醉意值上限 -1。
+Récupération au pic à glace Niveau d'ivresse -10, limite d'ivresse -1
+Kühle dich mit einem Eispickel ab. Eigener Trunkenheitsgrad -10, maximaler Trunkenheitsgrad -1
+Ochłonięcie szpikulcem do lodu. Własny poziom upicia: -10, maksymalny poziom upicia: -1
+Alivia a embriaguez com um picador de gelo. Embriaguez: -10. Embriaguez máxima: -1.
+Enfriamiento con picahielos Tu nivel de cogorza -10, límite de cogorza -1
+Enfriamiento con picahielo Tu nivel de ebriedad: -10, Tu límite de ebriedad: -1
+Buz kıracağıyla kendine gel. Kendi sarhoşluk seviyen -10, azami sarhoşluk seviyen -1
+悪魔の祝福
+恶魔的祝福
+惡魔的祝福
+Bénédiction des démons
+Segen der Dämonin
+Błogosławieństwo Demona
+Bênção Demoníaca
+Bendición demoníaca
+Bendición del diablo
+İblisin Kutsaması
+悪魔にお祈り 選んだグラスひとつの度数が2倍になる
+向恶魔祈祷， 使所选的一杯酒度数变为2倍。
+向惡魔祈禱。 所選的一個酒杯，酒精濃度變為2倍。
+Prière aux démons Le degré d'un verre choisi est doublé.
+Gebet an die Dämonin. Verdoppelt die Stärke des ausgewählten Glases.
+Oração a uma entidade demoníaca. O teor alcoólico de 1 copo escolhido dobra.
+Reza al demonio. La graduación del chupito elegido se multiplica por 2.
+Súplica al diablo. Duplica la graduación del vaso que elijas.
+İblise dua et. Seçilen bir bardağın alkol oranı 2 katına çıkar.
+悪魔にお祈り 選んだグラスひとつの度数が3倍になる
+向恶魔祈祷， 使所选的一杯酒度数变为3倍。
+向惡魔祈禱。 所選的一個酒杯，酒精濃度變為3倍。
+Prière aux démons Le degré d'un verre choisi est triplé.
+Gebet an die Dämonin. Verdreifacht die Stärke des ausgewählten Glases.
+Oração a uma entidade demoníaca. O teor alcoólico de 1 copo escolhido triplica.
+Reza al demonio. La graduación del chupito elegido se multiplica por 3.
+Súplica al diablo. Triplica la graduación del vaso que elijas.
+İblise dua et. Seçilen bir bardağın alkol oranı 3 katına çıkar.
+悪魔にお祈り 選んだグラスひとつの度数が4倍になる
+向恶魔祈祷， 使所选的一杯酒度数变为4倍。
+向惡魔祈禱。 所選的一個酒杯，酒精濃度變為4倍。
+Prière aux démons Le degré d'un verre choisi est quadruplé.
+Gebet an die Dämonin. Vervierfacht die Stärke des ausgewählten Glases.
+Oração a uma entidade demoníaca. O teor alcoólico de 1 copo escolhido quadruplica.
+Reza al demonio. La graduación del chupito elegido se multiplica por 4.
+Súplica al diablo. Cuadruplica la graduación del vaso que elijas.
+İblise dua et. Seçilen bir bardağın alkol oranı 4 katına çıkar.
+悪魔にお祈り 選んだグラスひとつの度数が5倍になる
+向恶魔祈祷， 使所选的一杯酒度数变为5倍。
+向惡魔祈禱。 所選的一個酒杯，酒精濃度變為5倍。
+Prière aux démons Le degré d'un verre choisi est quintuplé.
+Gebet an die Dämonin. Verfünffacht die Stärke des ausgewählten Glases.
+Modlitwa do demona. Moc jednego wybranego kieliszka wzrasta pięciokrotnie.
+Oração a uma entidade demoníaca O teor alcoólico de um copo escolhido quintuplica.
+Reza al demonio. La graduación del chupito elegido se multiplica por 5.
+Súplica al diablo. Quintuplica la graduación del vaso que elijas.
+İblise dua et. Seçilen bir bardağın alkol oranı 5 katına çıkar.
+錯乱の鐘
+错乱之钟
+錯亂之鐘
+Dzwon Obłędu
+Sino da Confusão
+Campana de la confusión
+Delilik Çanı
+錯乱したファムが2杯飲む。50%の確率で失敗する ※即座にグラス選択へ移行
+使梵陷入精神错乱，令其喝下两杯酒。有50%的概率失败。 ※使用后立即进入选杯环节。
+錯亂的法姆會喝下2杯。有50%的機率失敗。 ※使用後立即進入酒杯選擇階段。
+Femme, prise de confusion, boit 2 verres. 50 % de chances d'échec. * Utiliser ceci fait passer immédiatement à la phase de sélection des verres.
+Die verwirrte Femme trinkt 2 Gläser. Mit einer Wahrscheinlichkeit von 50 % schlägt der Effekt fehl. * Bei Einsatz sofort zur Glasauswahl-Phase.
+Oszołomiona Femme wypije 2 kieliszki. 50% prawdopodobieństwa, że się to nie uda. Uwaga: użycie natychmiast spowoduje przeniesienie do fazy wyboru kieliszków.
+Femme, confundida, bebe 2 chupitos. Falla con un 50 % de probabilidad. * Al usarla, pasas de inmediato a la fase de elección de chupito.
+Femme, presa del delirio, bebe dos vasos. Tiene un 50% de probabilidad de fallar. *Al usarlo, pasas de inmediato a la fase de selección de vasos.
+Femme, in delirio, beve 2 bicchieri. Fallisce con il 50% di probabilità. Nota: dopo l'uso si passa subito alla fase di scelta del bicchiere.
+Çıldıran Femme 2 bardak içer. %50 ihtimalle başarısız olur. * Kullanıldığında hemen bardak seçme aşamasına geçilir.
+Femme ที่วิปลาสจะดื่ม 2 แก้ว มีโอกาสล้มเหลว 50% * เมื่อใช้จะเข้าสู่เฟสเลือกแก้วทันที
+錯乱したファムが2杯飲む。30%の確率で失敗する ※即座にグラス選択へ移行
+使梵陷入精神错乱，令其喝下两杯酒。有30%的概率失败。 ※使用后立即进入选杯环节。
+錯亂的法姆會喝下2杯。有30%的機率失敗。 ※使用後立即進入酒杯選擇階段。
+Femme, prise de confusion, boit 2 verres. 30 % de chances d'échec. * Utiliser ceci fait passer immédiatement à la phase de sélection des verres.
+Die verwirrte Femme trinkt 2 Gläser. Mit einer Wahrscheinlichkeit von 30 % schlägt der Effekt fehl. * Bei Einsatz sofort zur Glasauswahl-Phase.
+Oszołomiona Femme wypije 2 kieliszki. 30% prawdopodobieństwa, że się to nie uda. Uwaga: użycie natychmiast spowoduje przeniesienie do fazy wyboru kieliszków.
+Femme, confundida, bebe 2 chupitos. Falla con un 30 % de probabilidad. * Al usarla, pasas de inmediato a la fase de elección de chupito.
+Femme, presa del delirio, bebe dos vasos. Tiene un 30% de probabilidad de fallar. *Al usarlo, pasas de inmediato a la fase de selección de vasos.
+Femme, in delirio, beve 2 bicchieri. Fallisce con il 30% di probabilità. Nota: dopo l'uso si passa subito alla fase di scelta del bicchiere.
+Çıldıran Femme 2 bardak içer. %30 ihtimalle başarısız olur. * Kullanıldığında hemen bardak seçme aşamasına geçilir.
+Femme ที่วิปลาสจะดื่ม 2 แก้ว มีโอกาสล้มเหลว 30% * เมื่อใช้จะเข้าสู่เฟสเลือกแก้วทันที
+錯乱したファムが2杯飲む。10%の確率で失敗する ※即座にグラス選択へ移行
+使梵陷入精神错乱，令其喝下两杯酒。有10%的概率失败。 ※使用后立即进入选杯环节。
+錯亂的法姆會喝下2杯。有10%的機率失敗。 ※使用後立即進入酒杯選擇階段。
+Femme, prise de confusion, boit 2 verres. 10 % de chances d'échec. * Utiliser ceci fait passer immédiatement à la phase de sélection des verres.
+Die verwirrte Femme trinkt 2 Gläser. Mit einer Wahrscheinlichkeit von 10 % schlägt der Effekt fehl. * Bei Einsatz sofort zur Glasauswahl-Phase.
+Oszołomiona Femme wypije 2 kieliszki. 10% prawdopodobieństwa, że się to nie uda. Uwaga: użycie natychmiast spowoduje przeniesienie do fazy wyboru kieliszków.
+Femme, confundida, bebe 2 chupitos. Falla con un 10 % de probabilidad. * Al usarla, pasas de inmediato a la fase de elección de chupito.
+Femme, presa del delirio, bebe dos vasos. Tiene un 10% de probabilidad de fallar. *Al usarlo, pasas de inmediato a la fase de selección de vasos.
+Femme, in delirio, beve 2 bicchieri. Fallisce con il 10% di probabilità. Nota: dopo l'uso si passa subito alla fase di scelta del bicchiere.
+Çıldıran Femme 2 bardak içer. %10 ihtimalle başarısız olur. * Kullanıldığında hemen bardak seçme aşamasına geçilir.
+Femme ที่วิปลาสจะดื่ม 2 แก้ว มีโอกาสล้มเหลว 10% * เมื่อใช้จะเข้าสู่เฟสเลือกแก้วทันที
+錯乱したファムが2杯飲む。必ず成功する ※即座にグラス選択へ移行
+使梵陷入精神错乱，令其喝下两杯酒。必定成功。 ※使用后立即进入选杯环节。
+錯亂的法姆會喝下2杯。必定成功。 ※使用後立即進入酒杯選擇階段。
+Femme, prise de confusion, boit 2 verres. Réussit à coup sûr. * Utiliser ceci fait passer immédiatement à la phase de sélection des verres.
+Die verwirrte Femme trinkt 2 Gläser. Der Effekt gelingt garantiert. * Bei Einsatz sofort zur Glasauswahl-Phase.
+Oszołomiona Femme wypije 2 kieliszki. Sto procent szans na powodzenie. Uwaga: użycie natychmiast spowoduje przeniesienie do fazy wyboru kieliszków.
+Femme, confundida, bebe 2 chupitos. Siempre tiene éxito. * Al usarla, pasas de inmediato a la fase de elección de chupito.
+Femme, presa del delirio, bebe dos vasos. Nunca falla. *Al usarlo, pasas de inmediato a la fase de selección de vasos.
+Çıldıran Femme 2 bardak içer. Her zaman başarılı olur. * Kullanıldığında hemen bardak seçme aşamasına geçilir.
+Femme ที่วิปลาสจะดื่ม 2 แก้ว สำเร็จแน่นอน * เมื่อใช้จะเข้าสู่เฟสเลือกแก้วทันที
+碎杯破局
+突破
+Percée
+Atılım
+叩き割ってグラス選択をスキップする ※即座にグラス選択へ移行
+砸碎一个酒杯，跳过玩家的选杯。 ※使用后立即进入选杯环节。
+砸碎一個酒杯，跳過酒杯選擇。 ※使用後立即進入酒杯選擇階段。
+Brise un verre et saute la sélection des verres. * Utiliser ceci fait passer immédiatement à la phase de sélection des verres.
+Zerschlägt ein Glas und überspringt die Glasauswahl. * Bei Einsatz sofort zur Glasauswahl-Phase.
+Rozbij kieliszek i pomiń wybór kieliszków. Uwaga: użycie natychmiast spowoduje przeniesienie do fazy wyboru kieliszków.
+Rompe un chupito y salta la elección de chupito. * Al usarla, pasas de inmediato a la fase de elección de chupito.
+Rompe un vaso y sáltate la selección. *Al usarlo, pasas de inmediato a la fase de selección de vasos.
+Bardağı kırarak bardak seçimini atlar. * Kullanıldığında hemen bardak seçme aşamasına geçilir.
+叩き割ってグラス選択をスキップする。ドロー時に50%の確率でチェックを1枚獲得する ※即座にグラス選択へ移行
+砸碎一个酒杯，跳过玩家的选杯。抽牌时有50%的概率获得1张查验。 ※使用后立即进入选杯环节。
+砸碎一個酒杯，跳過酒杯選擇。抽牌時有50%的機率獲得1張「檢查」。 ※使用後立即進入酒杯選擇階段。
+Brise un verre et saute la sélection des verres. À la pioche, 50 % de chances d'obtenir 1 Vérification. * Utiliser ceci fait passer immédiatement à la phase de sélection des verres.
+Zerschlägt ein Glas und überspringt die Glasauswahl. Beim Ziehen besteht eine Wahrscheinlichkeit von 50 %, eine „Check“-Karte zu erhalten. * Bei Einsatz sofort zur Glasauswahl-Phase.
+Rozbij kieliszek i pomiń wybór kieliszków. 50% szans na to, że przy dobieraniu otrzymasz 1 kartę Sprawdzenie. Uwaga: użycie natychmiast spowoduje przeniesienie do fazy wyboru kieliszków.
+Quebra o copo e pula a escolha de copo. Ao comprar cartas, ganha 1 carta de Inspeção com 50% de chance. * Ao usar, vai imediatamente para a fase de escolha de copo.
+Rompe un chupito y salta la elección de chupito. Al robar, con un 50 % de probabilidad obtienes 1 Comprobación. * Al usarla, pasas de inmediato a la fase de elección de chupito.
+Rompe un vaso y sáltate la selección. Tiene un 50% de probabilidad de darte 1 Chequeo al robar. *Al usarlo, pasas de inmediato a la fase de selección de vasos.
+Spacca un bicchiere e salta la scelta del bicchiere. Alla pescata, con il 50% di probabilità si ottiene 1 Controllo. Nota: dopo l'uso si passa subito alla fase di scelta del bicchiere.
+Bardağı kırarak bardak seçimini atlar. Çekiş sırasında %50 ihtimalle 1 Kontrol kazanılır. * Kullanıldığında hemen bardak seçme aşamasına geçilir.
+叩き割ってグラス選択をスキップする。ドロー時にチェックを1枚獲得する ※即座にグラス選択へ移行
+砸碎一个酒杯，跳过玩家的选杯。抽牌时获得1张查验。 ※使用后立即进入选杯环节。
+砸碎一個酒杯，跳過酒杯選擇。抽牌時獲得1張「檢查」。 ※使用後立即進入酒杯選擇階段。
+Brise un verre et saute la sélection des verres. À la pioche, obtention de 1 Vérification. * Utiliser ceci fait passer immédiatement à la phase de sélection des verres.
+Zerschlägt ein Glas und überspringt die Glasauswahl. Beim Ziehen erhältst du eine „Check“-Karte. * Bei Einsatz sofort zur Glasauswahl-Phase.
+Rozbij kieliszek i pomiń wybór kieliszków. Przy dobieraniu otrzymasz 1 kartę Sprawdzenie. Uwaga: użycie natychmiast spowoduje przeniesienie do fazy wyboru kieliszków.
+Quebra o copo e pula a escolha de copo. Ao comprar cartas, ganha 1 carta de Inspeção. * Ao usar, vai imediatamente para a fase de escolha de copo.
+Rompe un chupito y salta la elección de chupito. Al robar, obtienes 1 Comprobación. * Al usarla, pasas de inmediato a la fase de elección de chupito.
+Rompe un vaso y sáltate la selección. Te da 1 Chequeo al robar. *Al usarlo, pasas de inmediato a la fase de selección de vasos.
+Bardağı kırarak bardak seçimini atlar. Çekiş sırasında 1 Kontrol kazanılır. * Kullanıldığında hemen bardak seçme aşamasına geçilir.
+叩き割ってグラス選択をスキップする。ドロー時にチェックを2枚獲得する ※使うと即座にグラス選択フェーズへ
+砸碎一个酒杯，跳过玩家的选杯。抽牌时获得2张查验。 ※使用后立即进入选杯环节。
+砸碎一個酒杯，跳過酒杯選擇。抽牌時獲得2張「檢查」。 ※使用後立即進入酒杯選擇階段。
+Brise un verre et saute la sélection des verres. À la pioche, obtention de 2 Vérifications. * Utiliser ceci fait passer immédiatement à la phase de sélection des verres.
+Zerschlägt ein Glas und überspringt die Glasauswahl. Beim Ziehen erhältst du zwei „Check“-Karten. * Bei Einsatz sofort zur Glasauswahl-Phase.
+Rozbij kieliszek i pomiń wybór kieliszków. Przy dobieraniu otrzymasz 2 karty Sprawdzenie. Uwaga: użycie natychmiast spowoduje przeniesienie do fazy wyboru kieliszków.
+Quebra o copo e pula a escolha de copo. Ao comprar cartas, ganha 2 cartas de Inspeção. * Ao usar, vai imediatamente para a fase de escolha de copo.
+Rompe un chupito y salta la elección de chupito. Al robar, obtienes 2 Comprobación. * Al usarla, pasas de inmediato a la fase de elección de chupito.
+Rompe un vaso y sáltate la selección. Te da 2 Chequeos al robar. *Al usarlo, pasas de inmediato a la fase de selección de vasos.
+Bardağı kırarak bardak seçimini atlar. Çekiş sırasında 2 Kontrol kazanılır. * Kullanıldığında hemen bardak seçme aşamasına geçilir.
+兴奋剂
+禁藥
+飲んだグラスの数だけ悪魔の肝臓 Lv. 1をドローできる ※悪魔の肝臓は酔い度上昇値を -1する
+根据饮用的酒杯数量，抽取等量的“恶魔之肝”。 ※“恶魔之肝”使醉酒度上升量 -1。
+可抽取與飲用的酒杯數量相同數量的「惡魔肝臟」。 ※「惡魔肝臟」會使醉意值上升量 -1。
+Permet de piocher autant de Foies du démon que de verres bus. * Un Foie du démon réduit l'augmentation du niveau d'ivresse de 1.
+Zieht so viele Dämonenleber, wie Gläser getrunken wurden. * Dämonenleber senkt den Anstieg des Trunkenheitsgrads um 1.
+Pozwala dobrać tyle kart Wątroba Demona, ile wypitych kieliszków. Uwaga: Wątroba Demona zmniejsza wzrost upicia o 1.
+Permite comprar 1 carta de Fígado Demoníaco para cada copo bebido. * Fígado Demoníaco aplica -1 ao aumento de embriaguez.
+Puedes robar tantas cartas de Hígado demoníaco como chupitos hayas bebido. * Hígado demoníaco reduce en 1 el aumento de cogorza.
+Puedes robar 1 Hígado del diablo por cada vaso que hayas bebido. *Hígado del diablo: aumento de ebriedad -1
+İçilen bardak sayısı kadar iblisin karaciğeri çekilebilir. * İblisin karaciğeri sarhoşluk artışını -1 yapar.
+飲んだグラスの数だけ悪魔の肝臓 Lv. 2をドローできる ※悪魔の肝臓 Lv. 2は酔い度上昇値を -2する
+根据饮用的酒杯数量，抽取等量的“恶魔之肝 Lv. 2”。 ※“恶魔之肝 Lv. 2”使醉酒度上升量 -2。
+可抽取與飲用的酒杯數量相同數量的「惡魔肝臟 Lv. 2」。 ※「惡魔肝臟 Lv. 2」會使醉意值上升量 -2。
+마신 술잔의 수만큼 악마의 간 Lv. 2를 뽑을 수 있다 ※악마의 간 Lv. 2는 취기 수치를 2 내린다
+Permet de piocher autant de Foies du démon Niv. 2 que de verres bus. * Un Foie du démon Niv. 2 réduit l'augmentation du niveau d'ivresse de 2.
+Zieht so viele Dämonenleber Lv. 2, wie Gläser getrunken wurden. * Dämonenleber Lv. 2 senkt den Anstieg des Trunkenheitsgrads um 2.
+Pozwala dobrać tyle kart Wątroba Demona Lv. 2, ile wypitych kieliszków. Uwaga: Wątroba Demona Lv. 2 zmniejsza wzrost upicia o 2.
+Permite comprar 1 carta de Fígado Demoníaco Nv. 2 para cada copo bebido. * Fígado Demoníaco Nv. 2 aplica -2 ao aumento de embriaguez.
+Puedes robar tantas cartas de Hígado demoníaco Nv. 2 como chupitos hayas bebido. * Hígado demoníaco Nv. 2 reduce en 2 el aumento de cogorza.
+Puedes robar 1 Hígado del diablo Nv. 2 por cada vaso que hayas bebido. * Hígado del diablo Nv. 2: aumento de ebriedad -2
+İçilen bardak sayısı kadar iblisin karaciğeri Lv. 2 çekilebilir. * İblisin karaciğeri Lv. 2 sarhoşluk artışını -2 yapar.
+飲んだグラスの数だけ悪魔の肝臓 Lv. 3をドローできる ※悪魔の肝臓 Lv. 3は酔い度上昇値を -3する
+根据饮用的酒杯数量，抽取等量的“恶魔之肝 Lv. 3”。 ※“恶魔之肝 Lv. 3”使醉酒度上升量 -3。
+可抽取與飲用的酒杯數量相同數量的「惡魔肝臟 Lv. 3」。 ※「惡魔肝臟 Lv. 3」會使醉意值上升量 -3。
+마신 술잔의 수만큼 악마의 간 Lv. 3을 뽑을 수 있다 ※악마의 간 Lv. 3은 취기 수치를 3 내린다
+Permet de piocher autant de Foies du démon Niv. 3 que de verres bus. * Un Foie du démon Niv. 3 réduit l'augmentation du niveau d'ivresse de 3.
+Zieht so viele Dämonenleber Lv. 3, wie Gläser getrunken wurden. * Dämonenleber Lv. 3 senkt den Anstieg des Trunkenheitsgrads um 3.
+Pozwala dobrać tyle kart Wątroba Demona Lv. 3, ile wypitych kieliszków. Uwaga: Wątroba Demona Lv. 3 zmniejsza wzrost upicia o 3.
+Permite comprar 1 carta de Fígado Demoníaco Nv. 3 para cada copo bebido. * Fígado Demoníaco Nv. 3 aplica -3 ao aumento de embriaguez.
+Puedes robar tantas cartas de Hígado demoníaco Nv. 3 como chupitos hayas bebido. * Hígado demoníaco Nv. 3 reduce en 3 el aumento de cogorza.
+Puedes robar 1 Hígado del diablo Nv. 3 por cada vaso que hayas bebido. * Hígado del diablo Nv. 3: aumento de ebriedad -3
+İçilen bardak sayısı kadar iblisin karaciğeri Lv. 3 çekilebilir. * İblisin karaciğeri Lv. 3 sarhoşluk artışını -3 yapar.
+飲んだグラスの数だけ悪魔の肝臓 Lv. MAXをドローできる ※悪魔の肝臓 Lv. MAXは酔い度上昇値を -4する
+根据饮用的酒杯数量，抽取等量的“恶魔之肝 Lv. MAX”。 ※“恶魔之肝 Lv. MAX”使醉酒度上升量 -4。
+可抽取與飲用的酒杯數量相同數量的「惡魔肝臟 Lv. MAX」。 ※「惡魔肝臟 Lv. MAX」會使醉意值上升量 -4。
+마신 술잔의 수만큼 악마의 간 Lv. MAX를 뽑을 수 있다 ※악마의 간 Lv. MAX는 취기 수치를 4 내린다
+Permet de piocher autant de Foies du démon Niv. MAX que de verres bus. * Un Foie du démon Niv. MAX réduit l'augmentation du niveau d'ivresse de 4.
+Zieht so viele Dämonenleber Lv. MAX, wie Gläser getrunken wurden. * Dämonenleber Lv. MAX senkt den Anstieg des Trunkenheitsgrads um 4.
+Pozwala dobrać tyle kart Wątroba Demona Lv. MAX, ile wypitych kieliszków. Uwaga: Wątroba Demona Lv. MAX zmniejsza wzrost upicia o 4.
+Можно взять столько карт «Печень демона ур. MAX», сколько было выпито рюмок. * «Печень демона ур. MAX» уменьшает прирост опьянения на 4.
+Permite comprar 1 carta de Fígado Demoníaco Nv. MÁX para cada copo bebido. * Fígado Demoníaco Nv. MÁX aplica -4 ao aumento de embriaguez.
+Puedes robar tantas cartas de Hígado demoníaco Nv. MÁX. como chupitos hayas bebido. * Hígado demoníaco Nv. MÁX reduce en 4 el aumento de cogorza.
+Puedes robar 1 Hígado del diablo Nv. MÁX por cada vaso que hayas bebido. *Hígado del diablo Nv. MÁX: aumento de ebriedad -4
+İçilen bardak sayısı kadar iblisin karaciğeri Lv. MAX çekilebilir. * İblisin Karaciğeri Lv. MAX sarhoşluk artışını -4 yapar.
+天国地獄
+天堂地狱
+天堂地獄
+Himmel und Hölle
+Niebo i Piekło
+Céu e Inferno
+Paraíso e Infierno
+コイントスの表裏でグラスひとつをお水かヘルスピリタスに変化させる
+抛一枚硬币，视其正反，将一杯酒变为水或地狱生命之水。
+依投擲硬幣的正反面，將一個酒杯變為水或地獄生命之水。
+Selon le résultat d'une partie de pile ou face, transforme un verre en Eau ou en Spirytus infernal.
+Verwandelt abhängig vom Ergebnis eines Münzwurfs ein Glas in Wasser oder Höllenspiritus.
+Rzut monetą zamienia jeden kieliszek w Wodę albo Piekielny Spirytus.
+Com cara ou coroa, transforma o conteúdo de 1 copo em Água ou Spirytuferno.
+Lanza una moneda: según salga cara o cruz, un chupito se convierte en Agüita o en Infespyritus.
+Lanza una moneda y, según el lado que salga, convierte un vaso en Agua o en HellSpirytus.
+Yazı tura sonucuna göre bir bardağı su ya da Helspiritus'a dönüştürür.
+コイントスの表裏でグラスひとつをお水かヘルスピリタスに変化させる ※コインの回転速度が50%になる
+抛一枚硬币，视其正反，将一杯酒变为水或地狱生命之水。 ※硬币旋转速度降至50%。
+依投擲硬幣的正反面，將一個酒杯變為水或地獄生命之水。 ※硬幣的旋轉速度變為50%。
+Selon le résultat d'une partie de pile ou face, transforme un verre en Eau ou en Spirytus infernal. * La vitesse de rotation de la pièce passe à 50 %.
+Verwandelt abhängig vom Ergebnis eines Münzwurfs ein Glas in Wasser oder Höllenspiritus. * Die Münze dreht sich mit 50 % Geschwindigkeit.
+Rzut monetą zamienia jeden kieliszek w Wodę albo Piekielny Spirytus. Uwaga: prędkość obrotu monety spada do 50%.
+Com cara ou coroa, transforma o conteúdo de 1 copo em Água ou Spirytuferno. * A velocidade de rotação da moeda cai para 50%.
+Lanza una moneda: según salga cara o cruz, un chupito se convierte en Agüita o en Infespyritus. * La moneda gira al 50 % de velocidad.
+Lanza una moneda y, según el lado que salga, convierte un vaso en Agua o en HellSpirytus. *La moneda gira al 50% de su velocidad.
+Con il lancio di una moneta trasforma un bicchiere in Acqua o in Spiritus infernale. Nota: la velocità di rotazione della moneta scende al 50%.
+Yazı tura sonucuna göre bir bardağı su ya da Helspiritus'a dönüştürür. * Paranın dönme hızı %50 olur.
+コイントスの表裏でグラスひとつをお水かヘルスピリタスに変化させる ※コインの回転速度が25%になる
+抛一枚硬币，视其正反，将一杯酒变为水或地狱生命之水。 ※硬币旋转速度降至25%。
+依投擲硬幣的正反面，將一個酒杯變為水或地獄生命之水。 ※硬幣的旋轉速度變為25%。
+Selon le résultat d'une partie de pile ou face, transforme un verre en Eau ou en Spirytus infernal. * La vitesse de rotation de la pièce passe à 25 %.
+Verwandelt abhängig vom Ergebnis eines Münzwurfs ein Glas in Wasser oder Höllenspiritus. * Die Münze dreht sich mit 25 % Geschwindigkeit.
+Rzut monetą zamienia jeden kieliszek w Wodę albo Piekielny Spirytus. Uwaga: prędkość obrotu monety spada do 25%.
+Com cara ou coroa, transforma o conteúdo de 1 copo em Água ou Spirytuferno. * A velocidade de rotação da moeda cai para 25%.
+Lanza una moneda: según salga cara o cruz, un chupito se convierte en Agüita o en Infespyritus. * La moneda gira al 25 % de velocidad.
+Lanza una moneda y, según el lado que salga, convierte un vaso en Agua o en HellSpirytus. *La moneda gira al 25% de su velocidad.
+Con il lancio di una moneta trasforma un bicchiere in Acqua o in Spiritus infernale. Nota: la velocità di rotazione della moneta scende al 25%.
+Yazı tura sonucuna göre bir bardağı su ya da Helspiritus'a dönüştürür. * Paranın dönme hızı %25 olur.
+コイントスの表裏でグラスひとつをお水かヘルスピリタスに変化させる ※コインの回転速度が10%になる
+抛一枚硬币，视其正反，将一杯酒变为水或地狱生命之水。 ※硬币旋转速度降至10%。
+依投擲硬幣的正反面，將一個酒杯變為水或地獄生命之水。 ※硬幣的旋轉速度變為10%。
+Selon le résultat d'une partie de pile ou face, transforme un verre en Eau ou en Spirytus infernal. * La vitesse de rotation de la pièce passe à 10 %.
+Verwandelt abhängig vom Ergebnis eines Münzwurfs ein Glas in Wasser oder Höllenspiritus. * Die Münze dreht sich mit 10 % Geschwindigkeit.
+Rzut monetą zamienia jeden kieliszek w Wodę albo Piekielny Spirytus. Uwaga: prędkość obrotu monety spada do 10%.
+Com cara ou coroa, transforma o conteúdo de 1 copo em Água ou Spirytuferno. * A velocidade de rotação da moeda cai para 10%.
+Lanza una moneda: según salga cara o cruz, un chupito se convierte en Agüita o en Infespyritus. * La moneda gira al 10 % de velocidad.
+Lanza una moneda y, según el lado que salga, convierte un vaso en Agua o en HellSpirytus. *La moneda gira al 10% de su velocidad.
+Con il lancio di una moneta trasforma un bicchiere in Acqua o in Spiritus infernale. Nota: la velocità di rotazione della moneta scende al 10%.
+Yazı tura sonucuna göre bir bardağı su ya da Helspiritus'a dönüştürür. * Paranın dönme hızı %10 olur.
+呕吐之吻
+嘔吐之吻
+Wymiotny Pocałunek
+Beijo de Vômito
+Kusmuk Öpücüğü
+このターンの酔い度上昇をすべてファム・スールに転嫁 ※即座にグラス選択へ移行。次のドロー後、手札は0枚になる
+将本回合上升的全部醉酒度转移给梵·醺儿，并立即进入选杯阶段，下次抽牌后手牌清空。
+將本回合的醉意值上升量全部推給法姆・蘇爾，並立即進入選杯階段，下次抽牌後手牌清空。
+Toute l'augmentation du niveau d'ivresse de ce tour est reportée sur Femme Soûle et passe immédiatement à la sélection du verre ; après la prochaine pioche, la main est vidée.
+Der gesamte Anstieg des Trunkenheitsgrads dieses Zuges wird auf Femme Soule abgewälzt, und es geht sofort zur Glasauswahl über; nach dem nächsten Ziehen ist die Hand leer.
+Cały wzrost upicia w tej turze zostaje przerzucony na Femme Soule, od razu przechodząc do wyboru kieliszka; po następnym dobraniu ręka jest pusta.
+Faz Femme Soule arcar com todo o aumento de embriaguez deste turno e avança direto para a seleção de copo; após a próxima compra, a mão fica vazia.
+Le endosas a Femme Soule todo el aumento de cogorza de este turno y pasas enseguida a elegir el chupito; tras el próximo robo, te quedas sin cartas en mano.
+Le cargas a Femme Soule todo el aumento de ebriedad de este turno y pasas de inmediato a elegir el vaso; después del próximo robo, te quedas sin cartas en la mano.
+Bu turdaki tüm sarhoşluk artışını Femme Soule'a yükler ve hemen bardak seçimine geçer; sonraki çekişten sonra el boşalır.
+ผลักค่าการเพิ่มระดับความเมาในตานี้ทั้งหมดให้ Femme Soule แล้วเข้าสู่การเลือกแก้วทันที หลังจั่วการ์ดครั้งถัดไป การ์ดในมือจะหมดไป
+このターンの酔い度上昇をすべてファム・スールに転嫁 ※即座にグラス選択へ移行。次のドロー後、手札はチェック1枚のみになる
+将本回合上升的全部醉酒度转移给梵·醺儿，并立即进入选杯阶段，下次抽牌后手牌仅剩1张查验。
+將本回合的醉意值上升量全部推給法姆・蘇爾，並立即進入選杯階段，下次抽牌後手牌僅剩1張「檢查」。
+Toute l'augmentation du niveau d'ivresse de ce tour est reportée sur Femme Soûle et passe immédiatement à la sélection du verre ; après la prochaine pioche, la main ne contient plus qu'1 Vérification.
+Der gesamte Anstieg des Trunkenheitsgrads dieses Zuges wird auf Femme Soule abgewälzt, und es geht sofort zur Glasauswahl über; nach dem nächsten Ziehen besteht die Hand nur noch aus 1 Check.
+Cały wzrost upicia w tej turze zostaje przerzucony na Femme Soule, od razu przechodząc do wyboru kieliszka; po następnym dobraniu w ręce zostaje tylko 1 karta Sprawdzenie.
+Faz Femme Soule arcar com todo o aumento de embriaguez deste turno e avança direto para a seleção de copo; após a próxima compra, a mão fica apenas com 1 carta de Inspeção.
+Le endosas a Femme Soule todo el aumento de cogorza de este turno y pasas enseguida a elegir el chupito; tras el próximo robo, tu mano pasa a tener solo 1 Comprobación.
+Le cargas a Femme Soule todo el aumento de ebriedad de este turno y pasas de inmediato a elegir el vaso; después del próximo robo, tu mano queda solo con 1 Chequeo.
+Bu turdaki tüm sarhoşluk artışını Femme Soule'a yükler ve hemen bardak seçimine geçer; sonraki çekişten sonra el yalnızca 1 Kontrol olur.
+ผลักค่าการเพิ่มระดับความเมาในตานี้ทั้งหมดให้ Femme Soule แล้วเข้าสู่การเลือกแก้วทันที หลังจั่วการ์ดครั้งถัดไป การ์ดในมือจะเหลือเช็ก 1 ใบ
+このターンの酔い度上昇をすべてファム・スールに転嫁 ※即座にグラス選択へ移行。次のドロー後、手札はチェック2枚のみになる
+将本回合上升的全部醉酒度转移给梵·醺儿，并立即进入选杯阶段，下次抽牌后手牌仅剩2张查验。
+將本回合的醉意值上升量全部推給法姆・蘇爾，並立即進入選杯階段，下次抽牌後手牌僅剩2張「檢查」。
+Toute l'augmentation du niveau d'ivresse de ce tour est reportée sur Femme Soûle et passe immédiatement à la sélection du verre ; après la prochaine pioche, la main ne contient plus que 2 Vérifications.
+Der gesamte Anstieg des Trunkenheitsgrads dieses Zuges wird auf Femme Soule abgewälzt, und es geht sofort zur Glasauswahl über; nach dem nächsten Ziehen besteht die Hand nur noch aus 2 Check.
+Cały wzrost upicia w tej turze zostaje przerzucony na Femme Soule, od razu przechodząc do wyboru kieliszka; po następnym dobraniu w ręce zostają tylko 2 karty Sprawdzenie.
+Faz Femme Soule arcar com todo o aumento de embriaguez deste turno e avança direto para a seleção de copo; após a próxima compra, a mão fica apenas com 2 cartas de Inspeção.
+Le endosas a Femme Soule todo el aumento de cogorza de este turno y pasas enseguida a elegir el chupito; tras el próximo robo, tu mano pasa a tener solo 2 Comprobaciones.
+Le cargas a Femme Soule todo el aumento de ebriedad de este turno y pasas de inmediato a elegir el vaso; después del próximo robo, tu mano queda solo con 2 Chequeos.
+Bu turdaki tüm sarhoşluk artışını Femme Soule'a yükler ve hemen bardak seçimine geçer; sonraki çekişten sonra el yalnızca 2 Kontrol olur.
+ผลักค่าการเพิ่มระดับความเมาในตานี้ทั้งหมดให้ Femme Soule แล้วเข้าสู่การเลือกแก้วทันที หลังจั่วการ์ดครั้งถัดไป การ์ดในมือจะเหลือเช็ก 2 ใบ
+このターンの酔い度上昇をすべてファム・スールに転嫁 ※即座にグラス選択へ移行。次のドロー後、手札はチェック3枚のみになる
+将本回合上升的全部醉酒度转移给梵·醺儿，并立即进入选杯阶段，下次抽牌后手牌仅剩3张查验。
+將本回合的醉意值上升量全部推給法姆・蘇爾，並立即進入選杯階段，下次抽牌後手牌僅剩3張「檢查」。
+Toute l'augmentation du niveau d'ivresse de ce tour est reportée sur Femme Soûle et passe immédiatement à la sélection du verre ; après la prochaine pioche, la main ne contient plus que 3 Vérifications.
+Der gesamte Anstieg des Trunkenheitsgrads dieses Zuges wird auf Femme Soule abgewälzt, und es geht sofort zur Glasauswahl über; nach dem nächsten Ziehen besteht die Hand nur noch aus 3 Check.
+Cały wzrost upicia w tej turze zostaje przerzucony na Femme Soule, od razu przechodząc do wyboru kieliszka; po następnym dobraniu w ręce zostają tylko 3 karty Sprawdzenie.
+Faz Femme Soule arcar com todo o aumento de embriaguez deste turno e avança direto para a seleção de copo; após a próxima compra, a mão fica apenas com 3 cartas de Inspeção.
+Le endosas a Femme Soule todo el aumento de cogorza de este turno y pasas enseguida a elegir el chupito; tras el próximo robo, tu mano pasa a tener solo 3 Comprobaciones.
+Le cargas a Femme Soule todo el aumento de ebriedad de este turno y pasas de inmediato a elegir el vaso; después del próximo robo, tu mano queda solo con 3 Chequeos.
+Bu turdaki tüm sarhoşluk artışını Femme Soule'a yükler ve hemen bardak seçimine geçer; sonraki çekişten sonra el yalnızca 3 Kontrol olur.
+ผลักค่าการเพิ่มระดับความเมาในตานี้ทั้งหมดให้ Femme Soule แล้วเข้าสู่การเลือกแก้วทันที หลังจั่วการ์ดครั้งถัดไป การ์ดในมือจะเหลือเช็ก 3 ใบ
+重置一饮
+重置槍擊
+Shot de réinitialisation
+Shot de Reinício
+Sıfırlama Shot’ı
+手札の酩酊トリックカードが出現可能なランダムなものに変化する
+手牌中的酒诡卡变为可出现的随机卡牌。
+手牌中的醉酒把戲卡，會隨機變為其他可出現的卡片。
+Les cartes Techniques d'ivresse en main sont remplacées par des cartes aléatoires parmi celles disponibles.
+Verwandelt die Rauschtrick-Karten auf der Hand in zufällige verfügbare Karten.
+Karty pijanych sztuczek w ręce zamieniają się na losowe spośród tych dostępnych.
+As cartas de truque ébrio na mão se transformam em outras aleatórias que possam aparecer.
+Le carte Trucco d’ebbrezza in mano si trasformano in altre casuali tra quelle disponibili.
+Eldeki sarhoşluk hilesi kartları çıkabilecek rastgele kartlara dönüşür.
+手札の酩酊トリックカードが出現可能なランダムなものに変化する 25%の確率でチェックを1枚獲得する
+手牌中的酒诡卡变为可出现的随机卡牌。 有25%的概率额外获得一张查验。
+手牌中的醉酒把戲卡，會隨機變為其他可出現的卡片。 有25%的機率獲得1張「檢查」。
+Les cartes Techniques d'ivresse en main sont remplacées par des cartes aléatoires parmi celles disponibles. 25 % de chances d'obtenir 1 Vérification.
+Verwandelt die Rauschtrick-Karten auf der Hand in zufällige verfügbare Karten. Mit 25 % Wahrscheinlichkeit wird 1 Check erhalten.
+Karty pijanych sztuczek w ręce zamieniają się na losowe spośród tych dostępnych. 25% szans na to, że otrzymasz 1 kartę Sprawdzenie.
+As cartas de truque ébrio na mão se transformam em outras aleatórias que possam aparecer. Ganha 1 carta de Inspeção com 25% de chance.
+Las cartas de trucos de cierrabares de tu mano se convierten en otras aleatorias de las disponibles. Con un 25 % de probabilidad, obtienes 1 Comprobación.
+Le carte Trucco d’ebbrezza in mano si trasformano in altre casuali tra quelle disponibili. Con il 25% di probabilità si ottiene 1 Controllo.
+Eldeki sarhoşluk hilesi kartları çıkabilecek rastgele kartlara dönüşür. %25 ihtimalle 1 Kontrol kazanılır.
+手札の酩酊トリックカードが出現可能なランダムなものに変化する 50%の確率でチェックを1枚獲得する
+手牌中的酒诡卡变为可出现的随机卡牌。 有50%的概率额外获得一张查验。
+手牌中的醉酒把戲卡，會隨機變為其他可出現的卡片。 有50%的機率獲得1張「檢查」。
+Les cartes Techniques d'ivresse en main sont remplacées par des cartes aléatoires parmi celles disponibles. 50 % de chances d'obtenir 1 Vérification.
+Verwandelt die Rauschtrick-Karten auf der Hand in zufällige verfügbare Karten. Mit 50 % Wahrscheinlichkeit wird 1 Check erhalten.
+Karty pijanych sztuczek w ręce zamieniają się na losowe spośród tych dostępnych. 50% szans na to, że otrzymasz 1 kartę Sprawdzenie.
+As cartas de truque ébrio na mão se transformam em outras aleatórias que possam aparecer. Ganha 1 carta de Inspeção com 50% de chance.
+Las cartas de trucos de cierrabares de tu mano se convierten en otras aleatorias de las disponibles. Con un 50 % de probabilidad, obtienes 1 Comprobación.
+Le carte Trucco d’ebbrezza in mano si trasformano in altre casuali tra quelle disponibili. Con il 50% di probabilità si ottiene 1 Controllo.
+Eldeki sarhoşluk hilesi kartları çıkabilecek rastgele kartlara dönüşür. %50 ihtimalle 1 Kontrol kazanılır.
+手札の酩酊トリックカードが出現可能なランダムなものに変化する チェックを必ず1枚獲得する
+手牌中的酒诡卡变为可出现的随机卡牌。 额外获得一张查验。
+手牌中的醉酒把戲卡，會隨機變為其他可出現的卡片。 必定獲得1張「檢查」。
+Les cartes Techniques d'ivresse en main sont remplacées par des cartes aléatoires parmi celles disponibles. Obtention garantie de 1 Vérification.
+Verwandelt die Rauschtrick-Karten auf der Hand in zufällige verfügbare Karten. Du erhältst garantiert eine „Check“-Karte.
+Karty pijanych sztuczek w ręce zamieniają się na losowe spośród tych dostępnych. Otrzymasz 1 kartę Sprawdzenie.
+As cartas de truque ébrio na mão se transformam em outras aleatórias que possam aparecer. Ganha 1 carta de Inspeção com certeza.
+Las cartas de trucos de cierrabares de tu mano se convierten en otras aleatorias de las disponibles. Obtienes 1 Comprobación garantizada.
+Le carte Trucco d’ebbrezza in mano si trasformano in altre casuali tra quelle disponibili. Si ottiene sempre 1 Controllo.
+Eldeki sarhoşluk hilesi kartları çıkabilecek rastgele kartlara dönüşür. Kesinlikle 1 Kontrol kazanılır.
+悪魔の肝臓 Lv. 1
+恶魔之肝 Lv. 1
+惡魔肝臟 Lv. 1
+악마의 간 Lv. 1
+Foie du démon Niv. 1
+Dämonenleber Lv. 1
+Wątroba Demona Lv. 1
+Fígado Demoníaco Nv. 1
+Hígado demoníaco Nv. 1
+Hígado del diablo Nv. 1
+İblisin Karaciğeri Lv. 1
+悪魔の肝臓 Lv. 2
+恶魔之肝 Lv. 2
+惡魔肝臟 Lv. 2
+악마의 간 Lv. 2
+Foie du démon Niv. 2
+Dämonenleber Lv. 2
+Wątroba Demona Lv. 2
+Fígado Demoníaco Nv. 2
+Hígado demoníaco Nv. 2
+Hígado del diablo Nv. 2
+İblisin Karaciğeri Lv. 2
+悪魔の肝臓 Lv. 3
+恶魔之肝 Lv. 3
+惡魔肝臟 Lv. 3
+악마의 간 Lv. 3
+Foie du démon Niv. 3
+Dämonenleber Lv. 3
+Wątroba Demona Lv. 3
+Fígado Demoníaco Nv. 3
+Hígado demoníaco Nv. 3
+Hígado del diablo Nv. 3
+İblisin Karaciğeri Lv. 3
+悪魔の肝臓 Lv. MAX
+恶魔之肝 Lv. MAX
+惡魔肝臟 Lv. MAX
+악마의 간 Lv. MAX
+Foie du démon Niv. MAX
+Dämonenleber Lv. MAX
+Wątroba Demona Lv. MAX
+Печень демона ур. MAX
+Fígado Demoníaco Nv. MÁX
+Hígado demoníaco Nv. MÁX
+Hígado del diablo Nv. MÁX
+İblisin Karaciğeri Lv. MAX
+グラスを飲んだときの酔い度上昇値を -1する ※2ターンで消滅する
+使饮酒时的醉酒度上升量 -1。 ※2回合后消失。
+飲用酒杯時的醉意值上升量 -1。 ※2回合後消失。
+Réduit de 1 l'augmentation du niveau d'ivresse lorsqu'un verre est bu. * Disparaît au bout de 2 tours.
+Senkt den Anstieg des Trunkenheitsgrads beim Trinken eines Glases um 1. * Verschwindet nach 2 Zügen.
+Al beber un vaso: aumento de ebriedad -1 *Desaparece después de 2 turnos.
+Bardak içildiğinde sarhoşluk artışını -1 yapar. * 2 tur sonra yok olur.
+グラスを飲んだときの酔い度上昇値を -2する ※2ターンで消滅する
+使饮酒时的醉酒度上升量 -2。 ※2回合后消失。
+飲用酒杯時的醉意值上升量 -2。 ※2回合後消失。
+Réduit de 2 l'augmentation du niveau d'ivresse lorsqu'un verre est bu. * Disparaît au bout de 2 tours.
+Senkt den Anstieg des Trunkenheitsgrads beim Trinken eines Glases um 2. * Verschwindet nach 2 Zügen.
+Al beber un vaso: aumento de ebriedad -2 *Desaparece después de 2 turnos.
+Bardak içildiğinde sarhoşluk artışını -2 yapar. * 2 tur sonra yok olur.
+グラスを飲んだときの酔い度上昇値を -3する ※2ターンで消滅する
+使饮酒时的醉酒度上升量 -3。 ※2回合后消失。
+飲用酒杯時的醉意值上升量 -3。 ※2回合後消失。
+Réduit de 3 l'augmentation du niveau d'ivresse lorsqu'un verre est bu. * Disparaît au bout de 2 tours.
+Senkt den Anstieg des Trunkenheitsgrads beim Trinken eines Glases um 3. * Verschwindet nach 2 Zügen.
+Al beber un vaso: aumento de ebriedad -3 *Desaparece después de 2 turnos.
+Bardak içildiğinde sarhoşluk artışını -3 yapar. * 2 tur sonra yok olur.
+グラスを飲んだときの酔い度上昇値を -4する ※2ターンで消滅する
+使饮酒时的醉酒度上升量 -4。 ※2回合后消失。
+飲用酒杯時的醉意值上升量 -4。 ※2回合後消失。
+Réduit de 4 l'augmentation du niveau d'ivresse lorsqu'un verre est bu. * Disparaît au bout de 2 tours.
+Senkt den Anstieg des Trunkenheitsgrads beim Trinken eines Glases um 4. * Verschwindet nach 2 Zügen.
+Al beber un vaso: aumento de ebriedad -4 *Desaparece después de 2 turnos.
+Bardak içildiğinde sarhoşluk artışını -4 yapar. * 2 tur sonra yok olur.
+悪酔い Lv. 1
+烂醉 Lv. 1
+惡醉 Lv. 1
+술주정 Lv. 1
+Übler Rausch Lv. 1
+Kötü Sarhoşluk Lv. 1
+悪酔い Lv. 2
+烂醉 Lv. 2
+惡醉 Lv. 2
+술주정 Lv. 2
+Übler Rausch Lv. 2
+Kötü Sarhoşluk Lv. 2
+悪酔い Lv. 3
+烂醉 Lv. 3
+惡醉 Lv. 3
+술주정 Lv. 3
+Übler Rausch Lv. 3
+Kötü Sarhoşluk Lv. 3
+悪酔い Lv. MAX
+烂醉 Lv. MAX
+惡醉 Lv. MAX
+술주정 Lv. MAX
+Übler Rausch Lv. MAX
+Тяжёлое опьянение ур. MAX
+Bebedeira Pesada Nv. MÁX
+Ciegazo Nv. MÁX
+Mala borrachera Nv. MÁX
+Kötü Sarhoşluk Lv. MAX
+グラスを飲んだときの酔い度上昇値を +1する ※2ターンで消滅する
+使饮酒时的醉酒度上升量 +1。 ※2回合后消失。
+飲用酒杯時的醉意值上升量 +1。 ※2回合後消失。
+Augmente de 1 l'augmentation du niveau d'ivresse lorsqu'un verre est bu. * Disparaît au bout de 2 tours.
+Erhöht den Anstieg des Trunkenheitsgrads beim Trinken eines Glases um 1. * Verschwindet nach 2 Zügen.
+Al beber un vaso: aumento de ebriedad +1 *Desaparece después de 2 turnos.
+Bardak içildiğinde sarhoşluk artışını +1 yapar. * 2 tur sonra yok olur.
+グラスを飲んだときの酔い度上昇値を +2する ※2ターンで消滅する
+使饮酒时的醉酒度上升量 +2。 ※2回合后消失。
+飲用酒杯時的醉意值上升量 +2。 ※2回合後消失。
+Augmente de 2 l'augmentation du niveau d'ivresse lorsqu'un verre est bu. * Disparaît au bout de 2 tours.
+Erhöht den Anstieg des Trunkenheitsgrads beim Trinken eines Glases um 2. * Verschwindet nach 2 Zügen.
+Al beber un vaso: aumento de ebriedad +2 *Desaparece después de 2 turnos.
+Bardak içildiğinde sarhoşluk artışını +2 yapar. * 2 tur sonra yok olur.
+グラスを飲んだときの酔い度上昇値を +3する ※2ターンで消滅する
+使饮酒时的醉酒度上升量 +3。 ※2回合后消失。
+飲用酒杯時的醉意值上升量 +3。 ※2回合後消失。
+Augmente de 3 l'augmentation du niveau d'ivresse lorsqu'un verre est bu. * Disparaît au bout de 2 tours.
+Erhöht den Anstieg des Trunkenheitsgrads beim Trinken eines Glases um 3. * Verschwindet nach 2 Zügen.
+Al beber un vaso: aumento de ebriedad +3 *Desaparece después de 2 turnos.
+Bardak içildiğinde sarhoşluk artışını +3 yapar. * 2 tur sonra yok olur.
+グラスを飲んだときの酔い度上昇値を +4する ※2ターンで消滅する
+使饮酒时的醉酒度上升量 +4。 ※2回合后消失。
+飲用酒杯時的醉意值上升量 +4。 ※2回合後消失。
+Augmente de 4 l'augmentation du niveau d'ivresse lorsqu'un verre est bu. * Disparaît au bout de 2 tours.
+Erhöht den Anstieg des Trunkenheitsgrads beim Trinken eines Glases um 4. * Verschwindet nach 2 Zügen.
+Al beber un vaso: aumento de ebriedad +4 *Desaparece después de 2 turnos.
+Bardak içildiğinde sarhoşluk artışını +4 yapar. * 2 tur sonra yok olur.

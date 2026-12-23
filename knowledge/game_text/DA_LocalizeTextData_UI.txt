@@ -1,0 +1,789 @@
+更改
+交換
+Değişim
+これで勝負
+就是它了
+用這個對決
+勝負をする
+对决
+開始對決
+挑战加成
+挑戰獎勵
+Bonus de défi
+Bônus de desafio
+Bono de desafío
+基準点
+基础点数
+基準分
+Pontuação base
+Puntuación base
+同種
+同类
+Même type
+Aynı tür
+特殊酒
+Alcool spécial
+Özel içki
+酩酊トリック
+酒诡
+醉酒把戲
+Truque ébrio
+Sarhoşluk Hilesi
+必要酔い度
+醉酒度要求
+所需醉意值
+Benötigter Trunkenheitsgrad
+Embriaguez necessária
+Gereken Sarhoşluk Seviyesi
+使用不可
+无法使用
+無法使用
+Niedostępne
+Indisponível
+Kullanılamaz
+ルール変更
+更改规则
+變更規則
+Changement de règles
+Regeländerung
+Mudança de regra
+Kural Değişikliği
+受け入れる
+接受
+梵诡
+法姆把戲
+Règles de Femme
+ทริกของ Femme
+超醉加成
+過度灌醉獎勵
+Bônus de overkill
+Bonificación por overkill
+手札上限を超えた
+超出手牌上限
+超過手牌上限
+Maximum de cartes en main dépassé
+Handkartenlimit überschritten
+Przekroczono limit kart w ręce
+Limite de cartas na mão excedido
+Límite de cartas en mano superado
+Azami El Kartı Sayısı Aşıldı
+捨てる
+弃牌
+棄牌
+Défausser
+Odrzuć
+テーブル確認
+查看状态
+確認狀況
+Vérifier la situation
+Status prüfen
+Sprawdź sytuację
+Durum Kontrolü
+手札確認
+查看手牌
+確認手牌
+Vérifier sa main
+Handkarten prüfen
+Sprawdź rękę
+Ver mão
+El Kontrolü
+设置
+PARAMÈTRES
+CONFIGURAÇÕES
+CONFIGURACIÓN
+基本設定
+常规设置
+Paramètres généraux
+Configurações gerais
+Ajustes básicos
+Configuración básica
+サウンド設定
+声音设置
+聲音設定
+Paramètres audio
+Ustawienia dźwięku
+Configurações de som
+Configuración de sonido
+Ses Ayarları
+言語設定
+语言设置
+語言設定
+Paramètres de langue
+Ustawienia języka
+Configurações de idioma
+Configuración de idioma
+Dil Ayarları
+基本設定を変更します
+更改常规设置
+變更基本設定。
+Modifier les paramètres généraux.
+Zmień ustawienia podstawowe
+Altera as configurações gerais.
+Permite cambiar los ajustes básicos.
+Permite cambiar la configuración básica.
+Genel ayarları değiştirir.
+サウンド設定を変更します
+更改声音设置
+變更聲音設定。
+Modifier les paramètres audio.
+Zmień ustawienia dźwięku
+Altera as configurações de som.
+Permite cambiar la configuración de sonido.
+Ses ayarlarını değiştirir.
+言語設定を変更します
+更改语言设置
+變更語言設定。
+Modifier les paramètres de langue.
+Zmień ustawienia języka
+Altera as configurações de idioma.
+Permite cambiar la configuración de idioma.
+Dil ayarlarını değiştirir.
+描画品質設定
+画质设置
+畫質設定
+Qualité graphique
+Grafikqualität
+Ustawienia jakości grafiki
+Qualidade gráfica
+Calidad gráfica
+Configuración de calidad gráfica
+Qualità grafica
+Grafik Kalitesi Ayarları
+画面設定
+显示设置
+畫面設定
+Paramètres d'affichage
+Configurações de tela
+Configuración de pantalla
+Ekran Ayarları
+解像度
+分辨率
+解析度
+Résolution
+Auflösung
+Rozdzielczość
+Resolução
+Resolución
+Çözünürlük
+帧率
+影格率
+Fréquence d'images
+Kare Hızı
+テキスト速度
+文字速度
+Szybkość tekstu
+Velocità del testo
+Metin Hızı
+カメラ感度
+镜头灵敏度
+鏡頭靈敏度
+Sensibilité de la caméra
+Czułość kamery
+Sensibilidade da câmera
+Sensibilidad de la cámara
+Sensibilità telecamera
+反転カメラ
+镜头反转
+鏡頭反轉
+Caméra inversée
+Odwrócenie kamery
+Inverter câmera
+Invertir cámara
+特殊画面エフェクト
+特殊特效
+Effets spéciaux
+Özel Efektler
+探索視野角
+探索视野
+探索視野
+Campo de visão
+Campo de visión
+移動速度
+移动速度
+Vitesse de déplacement
+Prędkość ruchu
+Velocità di movimento
+Hareket Hızı
+开启
+開啟
+Włączone
+关闭
+關閉
+Wyłączone
+Kapalı
+全体音量
+总音量
+整體音量
+Volume général
+Gesamtlautstärke
+Głośność ogólna
+背景音乐
+Música
+Müzik
+音效
+Efekty dźwiękowe
+语音
+語音
+Głosy
+默认
+預設
+Par défaut
+Domyślne
+Padrão
+Varsayılan
+決定
+确定
+確定
+Bestätigen
+Zatwierdź
+戻る
+返回
+Zurück
+Wróć
+設定を反映させますか？
+是否应用设置？
+要套用設定嗎？
+Appliquer les paramètres ?
+Einstellungen übernehmen?
+Zastosować ustawienia?
+Aplicar as configurações?
+¿Aplicar los ajustes?
+¿Aplicar la configuración?
+Ayarlar uygulansın mı?
+新游戏
+新遊戲
+继续游戏
+繼續
+地獄の99番勝負
+地狱的99场对决
+地獄99場對決
+99 Höllenduelle
+99 pojedynków w piekle
+Cehennemde 99 Kapışma
+設定
+Paramètres
+Configurações
+Configuración
+ゲーム終了
+退出游戏
+結束遊戲
+Zakończ grę
+Oyundan Çık
+X（Twitter）
+不具合報告
+问题反馈
+回報問題
+Zgłoś błąd
+制作人员
+CRÉDITS
+CRÉDITOS
+KÜNYE
+周边
+周邊
+Produits dérivés
+Gadżety
+Mercancía
+Hediyelik Eşya
+配信ガイドライン
+直播相关规范
+直播相關規範
+règles de diffusion
+wytyczne dotyczące transmisji
+diretrizes de transmissão
+directrices de retransmisión
+lineamientos de transmisión
+yayın kuralları
+セーブデータ削除
+删除存档
+刪除存檔
+Spielstand löschen
+Usuń zapis gry
+Kayıt Verisini Sil
+セーブデータを削除しますか？
+要删除存档吗？
+要刪除存檔嗎？
+Spielstand löschen?
+Usunąć zapis gry?
+¿Borrar los datos de guardado?
+¿Borrar los datos guardados?
+Kayıt verisi silinsin mi?
+セーブデータを上書きしますか？ （LEVELとコインの数値は引き継がれます）
+要覆盖当前存档吗？ （等级和硬币数值将会保留）
+要覆蓋存檔嗎？ （LEVEL與硬幣數值將會保留）
+저장 데이터를 덮어쓰겠습니까? (LEVEL과 코인 수치는 그대로 유지됩니다)
+Écraser la sauvegarde ? (Votre niveau et vos pièces seront conservés.)
+Spielstand überschreiben? (LEVEL und Münzen bleiben erhalten.)
+Nadpisać zapis gry? (Poziom i monety zostaną zachowane.)
+Sobrescrever os dados salvos? (O nível e a quantidade de [Moedas] serão mantidos.)
+¿Sobrescribir los datos guardados? (Se conservarán tu NIVEL y tus monedas.)
+Kaydın üzerine yazılsın mı? (SEVİYE ve jeton miktarın korunur.)
+ต้องการบันทึกทับข้อมูลเซฟหรือไม่ (LEVEL และจำนวนเหรียญจะยังคงอยู่)
+セーブデータを上書きしますか？
+要覆盖当前存档吗？
+要覆蓋存檔嗎？
+Écraser la sauvegarde ?
+Spielstand überschreiben?
+Nadpisać zapis gry?
+¿Sobrescribir los datos guardados?
+Kaydın üzerine yazılsın mı?
+ゲームを終了しますか？
+要退出游戏吗？
+要結束遊戲嗎？
+Zakończyć grę?
+¿Salir del juego?
+Oyundan çıkılsın mı?
+菜单
+MENÜ
+MENÚ
+标题画面
+標題畫面
+Écran titre
+Ekran tytułowy
+Título
+Pantalla de Título
+Ana Menü
+等级
+NÍVEL
+SEVİYE
+酔い度上限
+醉酒度上限
+醉意值上限
+Embriaguez máxima
+Límite de cogorza
+Límite de ebriedad
+Azami Sarhoşluk Seviyesi
+残機（ロウソクの数）
+剩余生命（蜡烛数）
+剩餘機會（蠟燭數）
+Pozostałe życia (liczba świec)
+Vidas restantes (número de velas)
+Kalan Can (Mum Sayısı)
+初期手札枚数
+初始手牌数
+初始手牌數
+Cartes en main au départ
+Liczba kart w ręce startowej
+Cartas iniciais na mão
+Başlangıç Eli Kart Sayısı
+手札上限
+手牌上限
+Limit kart w ręce
+Limite de cartas na mão
+Límite de cartas en mano
+Azami El Kartı
+灵魂
+靈魂
+Âme
+YENİ
+タイトルに戻りますか？ 進行中のラウンドは保存されません
+是否返回标题画面？ 当前轮进度将无法保存。
+要返回標題畫面嗎？ 不會儲存進行中的該局遊戲。
+Revenir à l'écran titre ? La manche en cours ne sera pas sauvegardée.
+Zum Titelbildschirm zurückkehren? Die laufende Runde wird nicht gespeichert.
+Wrócić do ekranu tytułowego? Trwająca runda nie zostanie zapisana.
+Voltar à tela inicial? A rodada em andamento não será salva.
+¿Volver al título? La ronda en curso no se guardará.
+¿Volver a la pantalla de título? La ronda en curso no se guardará.
+Vuoi tornare al titolo? Il round in corso non verrà salvato.
+Ana menüye dönülsün mü? Devam eden raunt kaydedilmeyecek.
+ゲームを終了しますか？ 進行中のラウンドは保存されません
+是否退出游戏？ 当前轮进度将无法保存。
+要結束遊戲嗎？ 不會儲存進行中的該局遊戲。
+Quitter le jeu ? La manche en cours ne sera pas sauvegardée.
+Zakończyć grę? Trwająca runda nie zostanie zapisana.
+Sair do jogo? A rodada em andamento não será salva.
+¿Salir del juego? La ronda en curso no se guardará.
+Vuoi uscire dal gioco? Il round in corso non verrà salvato.
+Oyundan çıkılsın mı? Devam eden raunt kaydedilmeyecek.
+必要酔い度：{0}
+醉酒度要求：{0}
+所需醉意值：{0}
+Benötigter Trunkenheitsgrad: {0}
+Embriaguez necessária: {0}
+Gereken Sarhoşluk Seviyesi: {0}
+ファムと勝負
+和梵一决胜负
+挑戰法姆
+Zmierz się z Femme
+Femme ile Kapış
+ประลองกับ Femme
+探索を続ける
+继续探索
+繼續探索
+Kontynuuj eksplorację
+Seguir con la búsqueda.
+Keşfetmeye Devam Et
+一杯つきあってよ
+陪我喝一杯
+陪我喝一杯嘛
+Tómate un trago conmigo
+Bir kadehte bana eşlik et
+飲み込む
+喝下
+Łyknij
+飲まない
+不喝
+Nie łykaj
+Não engolir
+İçme
+確認
+查看
+Bestätigung
+Confirmación
+カウンターに戻る
+返回吧台
+返回吧檯
+Zurück zum Tresen
+Wróć do baru
+Voltar ao balcão
+Bara Dön
+移動
+移动
+Se déplacer
+Idź
+重试
+重試
+Réessayer
+Spróbuj ponownie
+続きから
+從上次繼續
+等级 {0}
+Nível {0}
+轮 {0}
+局 {0}
+VOCÊ
+跳过
+略過
+Überspringen
+Pomiń
+笔记
+筆記
+選べ
+选吧
+選擇
+Wähle
+Seç
+話す
+交谈
+交談
+Konuş
+梵呢？
+法姆呢？
+Où est Femme ?
+Cadê Femme?
+¿Y Femme?
+¿Dónde está Femme?
+Dov'è Femme?
+Femme ล่ะ?
+鍵がかかっている。もう、出られない。
+门锁上了，已经出不去了。
+門鎖上了。已經出不去了。
+C'est fermé à clé. Impossible de sortir, désormais.
+Die Tür ist verschlossen. Du kommst hier nicht mehr raus.
+Zamknięte na klucz. Nie ma już stąd wyjścia.
+Está trancada. Não há mais saída.
+Está cerrada a cal y canto. No se puede salir.
+Está cerrada con llave. Ya no hay salida.
+È chiusa a chiave. Ormai non si può più uscire.
+Kilitli. Artık dışarı çıkamazsın.
+トイレへの扉だ。今は開けないようだ。
+这是通往厕所的门。现在似乎打不开。
+這是通往廁所的門。現在似乎打不開。
+La porte des toilettes. Elle semble fermée pour le moment.
+Die Tür zur Toilette. Sie lässt sich gerade nicht öffnen.
+Drzwi do toalety. Wygląda na to, że w tej chwili są zamknięte.
+É a porta do banheiro. Parece que não dá para abrir agora.
+Es la puerta del baño. Ahora no se abre.
+Es la puerta del baño. Parece que ahora no se puede abrir.
+Tuvalete açılan kapı. Şu an açılmıyor gibi.
+ファムに吐き出された魂の気配を感じる
+感觉到了梵吐出的灵魂的气息
+感覺到法姆吐出的靈魂氣息。
+Tu sens la présence des âmes vomies par Femme.
+Du spürst die Präsenz der Seelen, die Femme ausgespuckt hat.
+Wyczuwasz obecność dusz, które zwymiotowała Femme.
+Você sente a presença das almas que Femme vomitou.
+Sientes la presencia de las almas que vomitó Femme.
+Femme'in kustuğu ruhların varlığını hissediyorsun.
+คุณสัมผัสได้ถึงวิญญาณที่ Femme อ้วกออกมา
+鍵がかかっている。
+门锁上了。
+門鎖上了。
+C'est fermé à clé.
+Die Tür ist verschlossen.
+Zamknięte na klucz.
+Está trancada.
+Está cerrada a cal y canto.
+Está cerrada con llave.
+È chiusa a chiave.
+ファムは奥の部屋で休んでいる。
+梵正在里面的房间休息。
+法姆正在裡面的房間休息。
+Femme odpoczywa w pokoju na tyłach.
+Femme está descansando no quarto dos fundos.
+Femme está descansando en la habitación del fondo.
+Femme está descansando en el cuarto del fondo.
+Femme กำลังพักอยู่ในห้องด้านใน
+ファムの過去について書かれた資料がある。
+这里有记载着梵的过去的资料。
+有一份記載法姆過去的資料。
+Il y a des documents qui retracent le passé de Femme.
+Hier liegen Unterlagen über Femmes Vergangenheit.
+Są tu materiały opisujące przeszłość Femme.
+Há documentos sobre o passado de Femme.
+Femme'in geçmişi hakkında belgeler var.
+มีเอกสารที่เขียนเกี่ยวกับอดีตของ Femme อยู่
+読む
+阅读
+閱讀
+放弃
+算了
+Vazgeç
+地獄のバーからのお願い
+来自地狱酒吧的请求
+來自地獄酒吧的請求
+Petite requête du bar de l'Enfer
+Eine Bitte aus der Bar der Hölle
+Prośba od piekielnego baru
+Cehennem barından bir rica
+本作にはお酒や飲酒に関する表現が含まれます。 地獄のお酒ならいくら飲んでも構いません。 ですが、現実のお酒は法律を守り、ご自身の体調やペースに合わせて、 節度を持ってお楽しみください。 悪魔との勝負に魂は賭けても命までは賭けないでください。 それでは、地獄に乾杯。
+本作包含与酒类及饮酒相关的内容。 地狱之酒可以尽情饮用。 但在现实中，请遵守法律法规，根据自身的健康状况和生活节奏适度饮酒。 与恶魔的较量可以赌上灵魂，但请不要赌上性命。 那么，为地狱干杯。
+本作品包含與酒類、飲酒相關的內容。 地獄之酒喝多少都無所謂， 但喝現實中的酒時須遵守法律，配合自身的身體狀況與步調理智飲酒。 您可以賭上靈魂與惡魔對決，但請別賠上性命。 那麼，讓我們為地獄乾杯吧。
+Ce jeu contient des représentations d'alcool et de consommation d'alcool. Dans le jeu, buvez autant d'alcool de l'Enfer que vous le désirez. Cependant, dans la réalité, respectez la loi et consommez l'alcool avec modération, en tenant compte de votre état de santé et de votre rythme. Face à la démone, misez votre âme si vous le souhaitez, mais jamais votre vie. Sur ce, portons un toast à l'Enfer.
+Dieses Spiel enthält Darstellungen von Alkohol und Alkoholkonsum. Vom Höllenschnaps darfst du so viel trinken, wie du willst. Bei echtem Alkohol aber halte dich an Gesetze und Grenzen und genieße nur in Maßen – passend zu deinem Zustand und deinem Tempo. Setze im Duell mit der Dämonin ruhig deine Seele aufs Spiel, aber niemals dein Leben. Und nun: Auf die Hölle.
+Ta gra zawiera treści związane z alkoholem i jego spożywaniem. Piekielnych trunków możesz pić, ile tylko chcesz. Prawdziwy alkohol pij jednak zgodnie z prawem, z umiarem i w tempie dopasowanym do własnego samopoczucia. W starciu z demonicą możesz postawić duszę, ale nigdy nie stawiaj życia. A zatem, wznieśmy toast za piekło.
+Este jogo contém representações de bebidas alcoólicas e do consumo de álcool. Se a bebida for do Inferno, pode beber à vontade. Mas a realidade é outra: respeite a lei e beba com moderação, levando em conta seu estado de saúde e seu próprio ritmo. Na disputa contra a demônia, aposte a alma, mas nunca a vida. E agora, um brinde ao Inferno.
+Este juego contiene referencias al consumo de alcohol. Disfruta de la bebida del Infierno tanto como gustes. Pero en la vida real, respeta la ley y bebe con moderación, teniendo en cuenta cómo te encuentras y tu propio ritmo. Apuesta el alma si quieres en tu duelo con la diablilla, pero nunca la vida. Y ahora, brindemos por el Infierno.
+Este juego contiene representaciones de alcohol y de su consumo. Con los tragos del Infierno, puedes beber todo lo que quieras. Pero, con el alcohol de verdad, respeta la ley y disfruta con moderación, según tu propio ritmo y tu estado físico. En el duelo contra la diablesa, apuesta tu alma, pero nunca tu vida. Y ahora, un brindis por el Infierno.
+Questo gioco contiene riferimenti all'alcol e al suo consumo. L'alcol dell'Inferno puoi berne quanto vuoi. Quello reale, però, consumalo con moderazione, nel rispetto della legge e in base alle tue condizioni e al tuo ritmo. Nella sfida contro la demonessa, giocati pure l'anima, ma non la vita. E ora, un brindisi all'Inferno.
+Bu oyunda alkol ve içki tüketimine ilişkin ifadeler yer alır. Cehennem içkisinden dilediğiniz kadar içebilirsiniz. Ancak gerçek hayatta yasalara uyun; kendi sağlığınıza ve temponuza göre, ölçülü bir şekilde keyfini çıkarın. İblisle girdiğiniz mücadelede ruhunuzu ortaya koyabilirsiniz ama canınızı asla. Haydi o hâlde, cehenneme şerefe.
+うさぎのいたところに、なにかのメモを見つけた
+在兔子所在之处发现了笔记。
+在兔子所在的地方發現了一張筆記。
+Vous trouvez une note là où était le lapin.
+Tam, gdzie był królik, znajdujesz jakąś notatkę.
+Você encontrou um bilhete onde o coelho estava.
+Hai trovato un appunto dove prima c’era il coniglio.
+Tavşanın olduğu yerde bir not buldun.
+日本語
+简体中文
+繁體中文
+Français
+Español (España)
+Español (Latinoamérica)
+Português (Brasil)
+Türkçe
+键盘
+鍵盤
+ŚREDNIA
+MÉDIA
+ÉLEVÉE
+YÜKSEK
+窗口模式
+視窗模式
+FENÊTRÉ
+PENCERELİ
+全屏
+全螢幕
+PLEIN ÉCRAN
+PEŁNY EKRAN
+无边框
+無邊框
+垂直同期
+垂直同步
+Sincronização vertical
+Sincronización vertical
+Yavaş
+普通
+一般
+Rápida
+Hızlı
+最大
+自动保存完成
+自動存檔完成
+Sauvegarde automatique terminée
+Autozapis ukończony
+Salvamento automático concluído
+Guardado automático completado
+Otomatik Kayıt Tamamlandı
+難易度
+难度
+難度
+Difficulté
+Poziom trudności
+Difficoltà
+【纯饮】
+【純飲】
+【Straight】
+【Czysty】
+【Pa' dentro】
+【Puro】
+【Liscio】
+【Sek】
+ストレートな難しさ。 地獄のお酒を楽しく味わいたい人間にオススメの難易度。
+直截了当的难度。 推荐给想痛快品味地狱之酒的人类。
+直來直往的難度。 推薦給想開心品嚐地獄之酒的人類。
+Une difficulté servie pure. Recommandée aux humains qui veulent savourer l'alcool de l'Enfer dans la bonne humeur.
+Ein unverfälschter Schwierigkeitsgrad. Empfohlen für Menschen, die den Höllenschnaps genussvoll trinken möchten.
+Trudność bez zmian czy też dodatków. Poziom polecany tym, którzy chcą przyjemnie delektować się piekielnymi trunkami.
+Una difficoltà senza fronzoli. Consigliata agli umani che vogliono godersi l'alcol dell'Inferno.
+Sek bir zorluk. Cehennem içkisinin tadını keyifle çıkarmak isteyen insanlara önerilir.
+【濃いめ】
+【加浓】
+【加濃】
+[Corsée]
+【Stark】
+【Mocniejszy】
+【Bien cargadita】
+【Cargado】
+【Bello forte】
+【Sert】
+濃いめの難しさ。 地獄のお酒でゲロゲロしたい人間にオススメの難易度。
+更浓更烈的难度。 推荐给想被地狱之酒灌到吐得昏天黑地的人类。
+加濃的難度。 推薦給想喝地獄之酒喝到狂吐的人類。
+Une difficulté plus corsée. Recommandée aux humains qui veulent vomir à flots l'alcool de l'Enfer.
+Ein kräftiger Schwierigkeitsgrad. Empfohlen für Menschen, die vom Höllenschnaps so richtig kotzen wollen.
+Mocniejsza dawka trudności. Poziom polecany tym, którzy chcą puszczać pawia po piekielnych trunkach.
+Una difficoltà bella forte. Consigliata agli umani che vogliono bere alcol dell'Inferno fino a vomitare.
+Sert bir zorluk. Cehennem içkisiyle öğürüp kusmak isteyen insanlara önerilir.
+ファム・スールと99ラウンド戦い抜き、地獄の盃を乾すのだ！ 1勝するごとに次のラウンドへ進む。コインでチップを支払えば、さらに先のラウンドへ挑戦できるぞ。 ●＋5ラウンド：400 コイン ●＋10ラウンド：800 コイン
+Battle Femme Soule for 99 rounds and drain Hell's cup to the last drop! Each win takes you to the next round. Pay a tip in coins to jump ahead to later rounds. ● +5 rounds: 400 coins ● +10 rounds: 800 coins
+与梵·醺儿奋战99轮，饮尽地狱之杯！ 每赢一场就进入下一轮。花硬币支付小费，还能挑战更后面的轮次哦。 ●+5轮：400 硬币 ●+10轮：800 硬币
+和法姆・蘇爾奮戰99局，乾盡地獄之杯吧！ 每贏一場，就能前進至下一局。支付硬幣作為小費，還能挑戰更後面的局數。 ●+5局：400 硬幣 ●+10局：800 硬幣
+Affrontez Femme Soûle pendant 99 manches et videz la coupe de l'Enfer ! Chaque victoire vous mène à la manche suivante. En laissant un pourboire en pièces, vous pourrez tenter une manche encore plus avancée. ● +5 manches : 400 pièces ● +10 manches : 800 pièces
+Steh 99 Runden gegen Femme Soule durch und leere den Kelch der Hölle! Mit jedem Sieg geht es in die nächste Runde. Wenn du ein Trinkgeld in Münzen zahlst, kannst du noch spätere Runden herausfordern. ● +5 Runden: 400 Münzen ● +10 Runden: 800 Münzen
+Przetrwaj 99 rund przeciw Femme Soule i opróżnij piekielne kieliszki! Każda wygrana prowadzi do następnej rundy. Zostaw napiwek w monetach, by móc rzucić wyzwanie Femme w dalszych rundach. ● +5 rund: 400 monet ● +10 rund: 800 monet
+Enfrente Femme Soule por 99 rodadas e esvazie o cálice do Inferno! Cada vitória leva à próxima rodada. Uma gorjeta em [Moedas] permite avançar ainda mais. ● +5 rodadas: 400 [Moedas] ● +10 rodadas: 800 [Moedas]
+¡Lucha 99 rondas contra Femme Soule y apura hasta la última gota del Infierno! Cada victoria te llevará a la siguiente ronda. Si pagas una propina en monedas, podrás saltarte rondas para desafiarla más adelante. ● +5 rondas: 400 monedas ● +10 rondas: 800 monedas
+¡Enfréntate a Femme Soule durante 99 rondas y bebe hasta la última gota de la copa del Infierno! Por cada victoria, avanzas a la siguiente ronda. Si dejas una propina en Monedas, podrás desafiarla en rondas más avanzadas. ● +5 rondas: 400 Monedas ● +10 rondas: 800 Monedas
+Affronta Femme Soule per 99 round e vuota il calice dell'Inferno! Ogni vittoria ti porta al round successivo. Pagando una mancia in monete, puoi affrontare round ancora più avanti. ● +5 round: 400 monete ● +10 round: 800 monete
+Femme Soule'a karşı 99 raunt boyunca mücadele et, cehennem kadehini son damlasına kadar iç! Her galibiyetle bir sonraki raunta geçersin. Jetonla bahşiş ödersen daha ilerideki rauntlara da meydan okuyabilirsin. ●+5 raunt: 400 jeton ●+10 raunt: 800 jeton
+สู้กับ Femme Soule ให้ครบ 99 รอบ แล้วดื่มจอกแห่งนรกให้หมด! ชนะหนึ่งครั้งก็จะไปยังรอบถัดไป หากจ่ายทิปด้วยเหรียญ ก็สามารถท้าประลองข้ามไปยังรอบที่ไกลกว่านั้นได้ ●+5 รอบ: 400 เหรียญ ●+10 รอบ: 800 เหรียญ
+次のラウンドに挑む
+挑战下一轮
+挑戰下一局
+Die nächste Runde angehen
+Podejmij wyzwanie następnej rundy
+Avançar para a próxima rodada
+5ラウンド先に挑む (400コイン)
+挑战5轮后的对局（400硬币）
+挑戰5局之後（400硬幣）
+Jouer 5 manches plus loin (400 pièces)
+5 Runden weiter antreten (400 Münzen)
+Avançar 5 rodadas (400 [Moedas])
+Desafiarla 5 rondas más adelante (400 monedas)
+Desafiar 5 rondas más adelante (400 Monedas)
+10ラウンド先に挑む (800コイン)
+挑战10轮后的对局（800硬币）
+挑戰10局之後（800硬幣）
+Jouer 10 manches plus loin (800 pièces)
+10 Runden weiter antreten (800 Münzen)
+Avançar 10 rodadas (800 [Moedas])
+Desafiarla 10 rondas más adelante (800 monedas)
+Desafiar 10 rondas más adelante (800 Monedas)
+お酒の悪魔
+酒魔
+掌管酒的惡魔
+La Démone de l'Alcool
+Die Dämonin des Alkohols
+Demonica Trunków
+A Demônia da Bebida
+İçki İblisi
+ファム・スールを描いた三連作の一枚目。 一枚目を知ると二枚目は凍てついた場所に現れる。 すべてを知るとファム・スールに█される。
+A triptych depicting Femme Soule. This is the first panel. Once you know the first, the second will appear in a place frozen over. Know them all, and you'll be k█lled by Femme Soule.
+描绘梵·醺儿的三联画。 这是第一幅。 知晓第一幅后，第二幅将会出现在冰封之地。 知晓一切后，就会被梵·醺儿█死。
+描繪法姆・蘇爾的三聯畫。 這是第一幅。 得知第一幅後，第二幅便會出現在冰封之地。 得知一切後，就會被法姆・蘇爾█死。
+Un triptyque représentant Femme Soûle. Voici le premier tableau. Une fois le premier découvert, le deuxième apparaîtra dans un lieu gelé. Découvre-les tous, et tu seras t█é par Femme Soûle.
+Ein Triptychon, das Femme Soule zeigt. Dies ist das erste Bild. Kennst du das erste, erscheint das zweite an einem vereisten Ort. Kennst du alle, wirst du von Femme Soule get█tet.
+Tryptyk przedstawiający Femme Soule. To pierwszy obraz. Gdy poznasz pierwszy, drugi pojawi się w zamarzniętym miejscu. Gdy poznasz wszystkie, Femme Soule cię zabi█e.
+Um tríptico retratando Femme Soule. Este é o primeiro quadro. Ao conhecer o primeiro, o segundo aparecerá em um lugar gelado. Ao conhecer todos, Femme Soule vai te ma█ar.
+Un tríptico que retrata a Femme Soule. Este es el primer cuadro. Al conocer el primero, el segundo aparecerá en un lugar helado. Al conocerlos todos, Femme Soule te ma█ará.
+Un trittico che ritrae Femme Soule. Questo è il primo quadro. Conoscendo il primo, il secondo apparirà in un luogo ghiacciato. Conoscendoli tutti, Femme Soule ti ucci█erà.
+Femme Soule'u betimleyen bir triptik. Bu, ilk tablo. İlkini öğrenince, ikincisi donmuş bir yerde belirir. Hepsini öğrenirsen, Femme Soule seni öldü█ecek.
+ภาพวาดสามชิ้นที่วาดถึง Femme นี่คือภาพแรก เมื่อรู้ภาพแรกแล้ว ภาพที่สองจะปรากฏในสถานที่ที่แข็งตัวเป็นน้ำแข็ง เมื่อรู้ทุกอย่างแล้ว จะถูก Femme █่า
+腐敗
+腐败
+Rozkład
+Decadência
+Çürüme
+ファム・スールを描いた三連作の二枚目。 二枚目を知ると三枚目は守護者の隣に現れる。 すべてを知るとファム・スールに█される。
+A triptych depicting Femme Soule. This is the second panel. Once you know the second, the third will appear beside the guardian. Know them all, and you'll be k█lled by Femme Soule.
+描绘梵·醺儿的三联画。 这是第二幅。 知晓第二幅后，第三幅将会出现在守护者身旁。 知晓一切后，就会被梵·醺儿█死。
+描繪法姆・蘇爾的三聯畫。 這是第二幅。 得知第二幅後，第三幅便會出現在守護者身旁。 得知一切後，就會被法姆・蘇爾█死。
+Un triptyque représentant Femme Soûle. Voici le deuxième tableau. Une fois le deuxième découvert, le troisième apparaîtra aux côtés du gardien. Découvre-les tous, et tu seras t█é par Femme Soûle.
+Ein Triptychon, das Femme Soule zeigt. Dies ist das zweite Bild. Kennst du das zweite, erscheint das dritte neben dem Wächter. Kennst du alle, wirst du von Femme Soule get█tet.
+Tryptyk przedstawiający Femme Soule. To drugi obraz. Gdy poznasz drugi, trzeci pojawi się obok strażnika. Gdy poznasz wszystkie, Femme Soule cię zabi█e.
+Um tríptico retratando Femme Soule. Este é o segundo quadro. Ao conhecer o segundo, o terceiro aparecerá ao lado do guardião. Ao conhecer todos, Femme Soule vai te ma█ar.
+Un tríptico que retrata a Femme Soule. Este es el segundo cuadro. Al conocer el segundo, el tercero aparecerá junto al guardián. Al conocerlos todos, Femme Soule te ma█ará.
+Un trittico che ritrae Femme Soule. Questo è il secondo quadro. Conoscendo il secondo, il terzo apparirà accanto al guardiano. Conoscendoli tutti, Femme Soule ti ucci█erà.
+Femme Soule'u betimleyen bir triptik. Bu, ikinci tablo. İkincisini öğrenince, üçüncüsü muhafızın yanında belirir. Hepsini öğrenirsen, Femme Soule seni öldü█ecek.
+ภาพวาดสามชิ้นที่วาดถึง Femme นี่คือภาพที่สอง เมื่อรู้ภาพที่สองแล้ว ภาพที่สามจะปรากฏข้างผู้พิทักษ์ เมื่อรู้ทุกอย่างแล้ว จะถูก Femme █่า
+豊穣の女神
+丰饶女神
+豐饥女神
+Déesse de la Fertilité
+Fruchtbarkeitsgöttin
+Dea della Fertilità
+Bereket Tanrıçası
+ファム・スールを描いた三連作、最後の一枚。 古代に崇拝されていた豊穣を司る女神█████は、後に悪魔「ファム・スール」となる。 ダーリン。 乙女の秘密を知ったんだから█されたって文句はないよね？
+A triptych depicting Femme Soule. This is the last panel. A goddess of fertility worshiped in ancient times, █████, would later become the demon Femme Soule. Darling. You've learned a maiden's secret, so you can't complain if I k█ll you, can you?
+描绘梵·醺儿的三联画。 这是最后一幅。 古代受人崇拜、掌管丰饶的女神█████，后来化为了恶魔“梵·醺儿”。 亲爱的。 你都知道了少女的秘密，那被我█死了也不能有怨言吧？
+描繪法姆・蘇爾的三聯畫。 這是最後一幅。 古代受人崇拜、掌管豐饒的女神█████，後來成為惡魔「法姆・蘇爾」。 達令。 你都知道了乙女的秘密，那被我█死了也不能有怨言吧？
+Un triptyque représentant Femme Soûle. Voici le dernier tableau. █████, déesse de la fertilité vénérée dans l'Antiquité, est devenue par la suite la démone « Femme Soûle ». Mon amour. Tu as découvert le secret d'une jeune fille, alors tu ne vas pas te plaindre si je te t█e, pas vrai ?
+Ein Triptychon, das Femme Soule zeigt. Dies ist das letzte Bild. █████, eine Fruchtbarkeitsgöttin, die in der Antike verehrt wurde, später wird sie zur Dämonin „Femme Soule“. Schatz. Du kennst jetzt das Geheimnis eines Mädchens – da wirst du dich doch nicht beschweren, wenn ich dich t█te, oder?
+Tryptyk przedstawiający Femme Soule. To ostatni obraz. █████, bogini urodzaju czczona w starożytności, później stała się demonicą „Femme Soule”. Kochanie. Skoro poznałeś sekret dziewicy, to chyba nie będziesz narzekać, jeśli cię zabi█ę, prawda?
+Um tríptico retratando Femme Soule. Este é o último quadro. █████, uma deusa da fertilidade venerada na Antiguidade, mais tarde, tornou-se a demônia Femme Soule. Meu amor. Você descobriu o segredo de uma donzela, então não vai reclamar se eu te ma█ar, vai?
+Un tríptico que retrata a Femme Soule. Este es el último cuadro. █████, una diosa de la fertilidad venerada en la Antigüedad, más tarde se convertiría en la diablilla «Femme Soule». Cari. Ya que conoces el secreto de una doncella, no te quejarás si te ma█o, ¿verdad?
+Un tríptico que retrata a Femme Soule. Este es el último cuadro. █████, una diosa de la fertilidad venerada en la antigüedad, más tarde se convertiría en la diablesa “Femme Soule”. Mi amor. Ya que conoces el secreto de una doncella, no te quejarás si te ma█o, ¿verdad?
+Un trittico che ritrae Femme Soule. Questo è l'ultimo quadro. █████, una dea della fertilità venerata nell'antichità, in seguito divenne la demonessa “Femme Soule”. Tesoro. Ora che conosci il segreto di una fanciulla, non ti lamenterai se ti ucci█o, vero?
+Femme Soule'u betimleyen bir triptik. Bu, son tablo. █████, antik çağlarda tapınılan bir bereket tanrıçası, daha sonra "Femme Soule" adlı iblise dönüşür. Sevgili. Bir kızın sırrını öğrendiğine göre, seni öldü█sem şikayet etmezsin, değil mi?
+ภาพวาดสามชิ้นที่วาดถึง Femme นี่คือภาพสุดท้าย เทพธิดา█████แห่งความอุดมสมบูรณ์ที่ได้รับการเคารพบูชาในยุคโบราณ ต่อมาได้กลายเป็นปีศาจ "Femme Soule" ที่รัก ในเมื่อรู้ความลับของสาวน้อยแล้ว ถ้าถูก█่าโดยฉันก็ไม่บ่นใช่ไหม?
+雰囲気を変えて
+换个气氛
+換個氣氛
+Stimmung ändern
+Zmień nastrój
+Atmosferi Değiştir
+軽快な雰囲気
+轻快氛围
+輕快氛圍
+Ambiance légère
+Beztroski nastrój
+地獄的な雰囲気
+地狱氛围
+地獄氛圍
+Höllische Stimmung
+Piekielny nastrój
+荘厳な雰囲気
+庄严氛围
+莊嚴氛圍
+Podniosły nastrój
+Görkemli Atmosfer
+混乱氛围
+混亂氛圍
+Ambiance déjantée
+Clima caótico
+Çılgın Hava
+チャレンジングな雰囲気
+挑战氛围
+挑戰氛圍
+Wymagający nastrój
+Zorlayıcı Atmosfer
+最初の勝負まで、 イベントシーンをスキップしますか？
+是否跳过过场， 直到开始首场对决？
+要跳過過場， 直到開始首場對決嗎？
+Passer les scènes d'événement jusqu'au premier duel ?
+Ereignisszenen bis zum ersten Duell überspringen?
+Pominąć sceny wydarzeń aż do pierwszego pojedynku?
+Pular as cenas de evento até o primeiro duelo?
+¿Saltar las escenas de evento hasta el primer duelo?
+¿Omitir las escenas de evento hasta el primer duelo?
+İlk düelloya kadar olay sahneleri atlansın mı?
+是否跳过过场？
+要跳過過場嗎？
+Passer les scènes d'événement ?
+Ereignisszenen überspringen?
+Pominąć sceny wydarzeń?
+¿Saltar las escenas de evento?
+¿Omitir las escenas de evento?
+Olay sahneleri atlansın mı?

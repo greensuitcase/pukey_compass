@@ -1,0 +1,22 @@
+# 运行时数据（宿主数据目录/本地都会生成）
+goal.json
+last_state.json
+regions.json
+now.png
+
+# 开发与测试产物
+_dev/
+calib/
+tests/__pycache__/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+templates.npz
+
+# 官方画集/卡面截图：不进仓库（运行时从游戏目录读）
+cards/
+hud_cache.json
+
+# 打包产物
+*.neko-plugin
