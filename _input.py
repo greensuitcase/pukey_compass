@@ -17,7 +17,10 @@ from ctypes import wintypes
 
 logger = logging.getLogger(__name__)
 
-user32 = ctypes.WinDLL("user32", use_last_error=True)
+try:
+    user32 = ctypes.WinDLL("user32", use_last_error=True)
+except (OSError, AttributeError):  # 非 Windows（如 CI 的 Linux）下 import 不炸
+    user32 = None  # type: ignore[assignment]
 
 WM_MOUSEMOVE = 0x0200
 WM_LBUTTONDOWN = 0x0201

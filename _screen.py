@@ -18,7 +18,7 @@ logger = logging.getLogger(__name__)
 try:
     user32 = ctypes.WinDLL("user32", use_last_error=True)
     kernel32 = ctypes.WinDLL("kernel32", use_last_error=True)
-except OSError:  # 非 Windows 环境下 import 不炸，函数调用时再报错
+except (OSError, AttributeError):  # 非 Windows 环境下 import 不炸，函数调用时再报错
     user32 = None  # type: ignore[assignment]
     kernel32 = None  # type: ignore[assignment]
 
